@@ -169,6 +169,19 @@ nav:
               - Áttekintés: tananyagok/szakkorok/imagine-logo/index.md
               - 1. A búvár úszása: tananyagok/szakkorok/imagine-logo/buvar-uszasa.md
               - 2. Mese – a hercegnő kiszabadítása: tananyagok/szakkorok/imagine-logo/mese-animacio.md
+          - Python – Kalandra fel!:
+              - Áttekintés: tananyagok/szakkorok/python/index.md
+              - 0. Python és Visual Studio Code: tananyagok/szakkorok/python/00.md
+              - 1. Bevezetés a Python programozásba: tananyagok/szakkorok/python/01.md
+              - 2. Szöveges kalandjáték: tananyagok/szakkorok/python/02.md
+              - 3. A karakter létrehozása: tananyagok/szakkorok/python/03.md
+              - 4. Döntések és elágazások: tananyagok/szakkorok/python/04.md
+              - 5. A harcrendszer: tananyagok/szakkorok/python/05.md
+              - 6. Színek, ikonok és időzítés: tananyagok/szakkorok/python/06.md
+              - 7. Életerősáv és karakteradatlap: tananyagok/szakkorok/python/07.md
+              - 8. A karakter hátizsákja: tananyagok/szakkorok/python/08.md
+              - 9. Interaktív harcrendszer: tananyagok/szakkorok/python/09.md
+              - 10. Változatos ellenfelek: tananyagok/szakkorok/python/10.md
   - Digitális eszköztár:
       - Áttekintés: eszkoztar/index.md
       - KRESZ-tanpálya:
