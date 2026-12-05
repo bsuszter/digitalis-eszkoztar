@@ -1,0 +1,2 @@
+html.python-no-copy .md-content pre { user-select: none; -webkit-user-select: none; }
+html.python-no-copy .md-content .md-clipboard { display: none !important; }

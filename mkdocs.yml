@@ -51,6 +51,7 @@ markdown_extensions:
   - pymdownx.superfences
 
 extra_css:
+  - stylesheets/python-no-copy.css
   - stylesheets/extra.css
   - stylesheets/link-cards.css
   - stylesheets/nav-highlight.css
@@ -60,6 +61,7 @@ extra_css:
   - stylesheets/layout-toggles.css
 
 extra_javascript:
+  - javascripts/python-no-copy.js
   - javascripts/nav-accordion.js
   - javascripts/image-lightbox.js
   - javascripts/layout-toggles.js
