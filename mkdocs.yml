@@ -51,6 +51,7 @@ markdown_extensions:
   - pymdownx.superfences
 
 extra_css:
+  - stylesheets/python-toolkit.css
   - stylesheets/python-no-copy.css
   - stylesheets/extra.css
   - stylesheets/link-cards.css
@@ -61,6 +62,7 @@ extra_css:
   - stylesheets/layout-toggles.css
 
 extra_javascript:
+  - javascripts/python-toolkit.js
   - javascripts/python-no-copy.js
   - javascripts/nav-accordion.js
   - javascripts/image-lightbox.js
@@ -186,6 +188,18 @@ nav:
               - 10. Változatos ellenfelek: tananyagok/szakkorok/python/10.md
   - Digitális eszköztár:
       - Áttekintés: eszkoztar/index.md
+      - Python és VS Code:
+          - Áttekintés: eszkoztar/python/index.md
+          - Telepítés: eszkoztar/python/telepites.md
+          - Kezelőfelület: eszkoztar/python/felulet.md
+          - Projekt létrehozása: eszkoztar/python/projekt.md
+          - Futtatás: eszkoztar/python/futtatas.md
+          - Billentyűparancsok: eszkoztar/python/billentyuk.md
+          - Hibakeresés: eszkoztar/python/hibakereses.md
+          - Csomagok telepítése: eszkoztar/python/csomagok.md
+          - Python-kisokos: eszkoztar/python/kisokos.md
+          - Színek és megjelenítés: eszkoztar/python/szinek.md
+          - Ikonok és karakterek: eszkoztar/python/karakterek.md
       - KRESZ-tanpálya:
           - Közös műszaki szabvány: eszkoztar/kresz-tanpalya/muszaki-szabvany.md
       - Inkscape:

@@ -15,6 +15,7 @@
 ## Programok és területek
 
 <div class="tool-grid">
+  <a class="tool-card" href="python/"><span class="tool-icon">🐍</span><span class="tool-tag">PROGRAMOZÁS</span><strong>Python és VS Code</strong><span>Telepítés, futtatás, hibakeresés, ikonok és Python-kisokos.</span><span class="tool-link">Eszköztár megnyitása →</span></a>
   <a class="tool-card" href="kresz-tanpalya/muszaki-szabvany/">
     <span class="tool-icon">🚦</span>
     <span class="tool-tag">KÖZÖS RENDSZER</span>
