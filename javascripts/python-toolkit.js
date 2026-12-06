@@ -1,0 +1,1 @@
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-py-char]');if(!b)return;const s=document.querySelector('.py-copy-status');const c=b.dataset.pyChar;try{await navigator.clipboard.writeText(c);if(s)s.textContent='Másolva: '+c+' — illeszd be Ctrl+V-vel!';}catch{if(s)s.textContent='A másolás nem sikerült. Jelöld ki és másold innen: '+c;}});
