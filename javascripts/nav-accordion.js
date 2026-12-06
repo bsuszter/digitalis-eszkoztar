@@ -32,6 +32,10 @@
 
   function markTopicItems() {
     const classByTitle = {
+      'Python és VS Code': 'nav-topic--python',
+      'Python – Kalandra fel!': 'nav-topic--python-course',
+      'Inkscape': 'nav-topic--inkscape',
+      'KRESZ-tanpálya': 'nav-topic--kresz',
       'Flowgorithm': 'nav-topic--flowgorithm',
       'micro:bit – MakeCode': 'nav-topic--microbit',
       'Edubit': 'nav-topic--edubit',
@@ -51,6 +55,12 @@
       const title = link.textContent.trim();
       const className = classByTitle[title];
       if (className) item.classList.add(className);
+      else if (item.matches('li.md-nav__item--nested')) {
+        const parent = item.parentElement?.closest('li.md-nav__item--nested');
+        const parentTitle = parent?.querySelector(':scope > .md-nav__link')?.textContent.trim();
+        const isTool = parentTitle === 'Digitális eszköztár' || (item.parentElement?.closest('nav.md-nav')?.getAttribute('data-md-level') === '1' && Array.from(item.querySelectorAll('a[href]')).some(a => /\/eszkoztar\//.test(a.href)));
+        if (isTool) item.classList.add('nav-tool-default');
+      }
     });
   }
 

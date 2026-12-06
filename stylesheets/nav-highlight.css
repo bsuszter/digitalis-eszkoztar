@@ -155,3 +155,18 @@
 .md-sidebar--primary .md-nav__item--nested > nav.md-nav {
   margin-top: .12rem;
 }
+
+/* Új eszközök alapértelmezett megjelenése, a külön színezések megőrzésével. */
+.md-sidebar--primary .nav-tool-default > .md-nav__link {
+  margin-top: .45rem; padding: .48rem .62rem; border-left: 4px solid #739bb4;
+  border-radius: 9px; background: #f1f6fa; color: #2e5871; font-weight: 800;
+}
+.md-sidebar--primary .nav-topic--python > .md-nav__link,
+.md-sidebar--primary .nav-topic--python-course > .md-nav__link {
+  margin-top: .45rem; padding: .48rem .62rem; border-left: 4px solid #3777a0;
+  border-radius: 9px; background: linear-gradient(110deg,#eaf3fb,#fff8e4); color: #245779; font-weight: 800;
+}
+.md-sidebar--primary .nav-topic--inkscape > .md-nav__link {
+  margin-top: .45rem; padding: .48rem .62rem; border-left: 4px solid #64748b;
+  border-radius: 9px; background: #f0f3f7; color: #34445a; font-weight: 800;
+}
