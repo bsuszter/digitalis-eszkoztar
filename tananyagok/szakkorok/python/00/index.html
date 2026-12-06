@@ -4046,10 +4046,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#keszitsd-elo-a-muhelyedet" class="md-nav__link">
+  <a href="#1-keszitsd-elo-a-muhelyedet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Készítsd elő a műhelyedet!
+        1. Készítsd elő a műhelyedet
       
     </span>
   </a>
@@ -4057,10 +4057,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#elso-futtatas" class="md-nav__link">
+  <a href="#2-elso-futtatas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Első futtatás
+        2. Első futtatás
       
     </span>
   </a>
@@ -9293,10 +9293,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#keszitsd-elo-a-muhelyedet" class="md-nav__link">
+  <a href="#1-keszitsd-elo-a-muhelyedet" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Készítsd elő a műhelyedet!
+        1. Készítsd elő a műhelyedet
       
     </span>
   </a>
@@ -9304,10 +9304,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#elso-futtatas" class="md-nav__link">
+  <a href="#2-elso-futtatas" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Első futtatás
+        2. Első futtatás
       
     </span>
   </a>
@@ -9416,28 +9416,31 @@
 
 
 <h1 id="0-python-es-visual-studio-code">0. Python és Visual Studio Code</h1>
-<h2 id="keszitsd-elo-a-muhelyedet">Készítsd elő a műhelyedet!</h2>
-<p>A Python futtatja a programot, a Visual Studio Code (VS Code) pedig a szerkesztő, amelyben megírod.</p>
-<ol>
-<li>Ha az iskolai gépen már telepítve vannak, ne telepítsd újra őket. Otthon a <a href="https://www.python.org/downloads/">Python</a> és a <a href="https://code.visualstudio.com/">VS Code</a> hivatalos oldaláról töltheted le őket.</li>
-<li>A VS Code bal oldalán nyisd meg az <strong>Extensions</strong> panelt (Ctrl+Shift+X). Keresd a Microsoft <strong>Python</strong> bővítményét.</li>
-<li>A <strong>File → Open Folder</strong> menüvel nyisd meg a saját Kalandjatek mappádat.</li>
-<li>Az Explorer panelen hozz létre egy <code>jatek.py</code> fájlt.</li>
-<li>A Ctrl+Shift+P billentyűkkel nyisd meg a parancspalettát, válaszd a <strong>Python: Select Interpreter</strong> parancsot, majd a telepített Python 3-at.</li>
-</ol>
-<h2 id="elso-futtatas">Első futtatás</h2>
-<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"Kalandra fel!"</span><span class="p">)</span>
-</code></pre></div>
-<p>Mentsd a fájlt (Ctrl+S), majd kattints a jobb felső sarokban a <strong>Run Python File</strong> háromszögre. Az alsó Terminal panelen jelenik meg az üzenet.</p>
+<div class="py-hero"><div><small>KALANDRA FEL! · 0. KÜLDETÉS</small><h2>Működő Python-műhely</h2><p>fájl · futtatás</p></div><div class="py-terminal"><span>KÜLDETÉS 0/10</span><p>□□□□□□□□□□</p></div></div>
+
 <div class="admonition tip">
-<p class="admonition-title">Képernyőképes segítség</p>
-<p>A <a href="https://code.visualstudio.com/docs/python/python-tutorial">VS Code hivatalos Python-útmutatója</a> képeken is bemutatja a mappanyitást, a bővítményt és a futtatást.</p>
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/telepites/">Telepítés</a> · <a href="../../../../eszkoztar/python/felulet/">VS Code felülete</a> · <a href="../../../../eszkoztar/python/projekt/">Projekt létrehozása</a> · <a href="../../../../eszkoztar/python/futtatas/">Futtatás</a></p>
 </div>
-<details class="question">
-<summary>Nem működik?</summary>
-<p>Ellenőrizd a .py kiterjesztést, a kiválasztott Python-értelmezőt és az idézőjeleket. A hibaüzenetben keresd a sor számát.</p>
-</details>
-<p><a href="../01/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<h2 id="1-keszitsd-elo-a-muhelyedet">1. Készítsd elő a műhelyedet</h2>
+<ol>
+<li><a href="../../../../eszkoztar/python/telepites/">Telepítés</a> – ellenőrizd a Pythont és a bővítményt.</li>
+<li><a href="../../../../eszkoztar/python/projekt/">Projekt létrehozása</a> – hozd létre a Kalandjatek mappát és a jatek.py fájlt.</li>
+<li><a href="../../../../eszkoztar/python/futtatas/">Futtatás</a> – válaszd ki az értelmezőt.</li>
+</ol>
+<p><img alt="VS Code – sematikus ábra" src="../../../../images/eszkoztar/python/vscode.svg" /></p>
+<h2 id="2-elso-futtatas">2. Első futtatás</h2>
+<p>Gépeld be a jatek.py fájlba:
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"Kalandra fel!"</span><span class="p">)</span>
+</code></pre></div></p>
+<p>Mentsd Ctrl+S-sel, majd kattints a Run Python File gombra.</p>
+<div class="py-terminal"><span>TERMINAL · MINTA</span><pre>Kalandra fel!</pre></div>
+
+<div class="admonition success">
+<p class="admonition-title">Készen állsz, ha…</p>
+<p>A terminálban megjelent az üzenet. Ha nem, nézd meg a <a href="../../../../eszkoztar/python/hibakereses/">hibakeresési segítséget</a>.</p>
+</div>
+<p><a href="../">Tartalomjegyzék</a> · <a href="../01/">Következő lecke →</a></p>
 
 
 

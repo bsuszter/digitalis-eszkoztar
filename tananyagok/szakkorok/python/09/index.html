@@ -4298,10 +4298,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#most-te-dontesz" class="md-nav__link">
+  <a href="#1-uj-dontes-minden-forduloban" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Most te döntesz!
+        1. Új döntés minden fordulóban
       
     </span>
   </a>
@@ -9282,10 +9282,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#most-te-dontesz" class="md-nav__link">
+  <a href="#1-uj-dontes-minden-forduloban" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Most te döntesz!
+        1. Új döntés minden fordulóban
       
     </span>
   </a>
@@ -9394,16 +9394,25 @@
 
 
 <h1 id="9-interaktiv-harcrendszer">9. Interaktív harcrendszer</h1>
-<h2 id="most-te-dontesz">Most te döntesz!</h2>
-<p>A harc eddig automatikus volt. Minden fordulóban kérjünk döntést.</p>
-<p>A harc while ciklusának elején, a játékos támadása helyett használd:</p>
+<div class="py-hero"><div><small>KALANDRA FEL! · 9. KÜLDETÉS</small><h2>A játékos irányít</h2><p>continue · döntés</p></div><div class="py-terminal"><span>KÜLDETÉS 9/10</span><p>■■■■■■■■■□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/hibakereses/">Hibakeresés</a></p>
+</div>
+<h2 id="1-uj-dontes-minden-forduloban">1. Új döntés minden fordulóban</h2>
+<div class="py-terminal"><span>TERMINAL · MINTA</span><pre>1. Támadás | 2. Gyógyital | 3. Menekülés: 2
+Gyógyultál!</pre></div>
+<p>A harc while ciklusában cseréld le a játékos támadását (a sebzés kiszámítását, levonását, kiírását és az utána lévő várakozást) az alábbi részletre. A teljes részlet a while belsejébe kerüljön, tehát még egy szinttel beljebb.</p>
 <div class="highlight"><pre><span></span><code><span class="n">választás</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"1. Támadás | 2. Gyógyital | 3. Menekülés: "</span><span class="p">)</span>
 <span class="k">if</span> <span class="n">választás</span> <span class="o">==</span> <span class="s2">"1"</span><span class="p">:</span>
-    <span class="n">támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span>
-    <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">támadás</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">"Sebzés:"</span><span class="p">,</span> <span class="n">támadás</span><span class="p">)</span>
+    <span class="n">játékos_támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span>
+    <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">játékos_támadás</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Sebzés:"</span><span class="p">,</span> <span class="n">játékos_támadás</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">életerősáv</span><span class="p">(</span><span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">],</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]))</span>
 <span class="k">elif</span> <span class="n">választás</span> <span class="o">==</span> <span class="s2">"2"</span><span class="p">:</span>
-    <span class="n">gyógyítás</span><span class="p">()</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">gyógyítás</span><span class="p">():</span>
+        <span class="k">continue</span>
 <span class="k">elif</span> <span class="n">választás</span> <span class="o">==</span> <span class="s2">"3"</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">"Elmenekültél!"</span><span class="p">)</span>
     <span class="k">return</span>
@@ -9411,16 +9420,16 @@
     <span class="nb">print</span><span class="p">(</span><span class="s2">"Válassz 1, 2 vagy 3 közül!"</span><span class="p">)</span>
     <span class="k">continue</span>
 </code></pre></div>
-<p>A régi győzelemvizsgálat és az ellenfél visszatámadása maradjon ezután. A continue a ciklus következő fordulójára ugrik, így hibás választásért nem kapsz sebzést. A gyógyítás ebben a változatban egy fordulóba kerül, akkor is, ha nincs italod.</p>
-<details class="question">
-<summary>Mi történik a 3-as választásnál?</summary>
-<p>A return befejezi a harc függvényt.</p>
-</details>
+<p>A régi győzelemvizsgálat és a szörny visszatámadása maradjon a részlet után, a while belsejében. A continue új fordulót kezd; hibás választás vagy hiányzó ital nem kerül fordulóba.</p>
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>Próbáld ki a támadást, a gyógyitalt kétszer, a hibás választást és a menekülést. A legyőzött ellenfél nem támadhat vissza.</p>
+</div>
 <div class="admonition tip">
 <p class="admonition-title">Extra kihívás</p>
-<p>Adj hozzá védekezést, amely csökkenti a következő kapott sebzést.</p>
+<p>Hozd vissza a színes kiírásokat a támadásnál, vagy adj hozzá védekezést.</p>
 </div>
-<p><a href="../10/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<p><a href="../08/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../10/">Következő lecke →</a></p>
 
 
 

@@ -4196,6 +4196,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#kapcsold-ossze-a-dontessel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kapcsold össze a döntéssel
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -9292,6 +9303,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#kapcsold-ossze-a-dontessel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kapcsold össze a döntéssel
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -9394,20 +9416,26 @@
 
 
 <h1 id="5-a-harcrendszer">5. A harcrendszer</h1>
+<div class="py-hero"><div><small>KALANDRA FEL! · 5. KÜLDETÉS</small><h2>Automatikus párbaj</h2><p>while · and · return</p></div><div class="py-terminal"><span>KÜLDETÉS 5/10</span><p>■■■■■□□□□□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/hibakereses/">Hibakeresés</a> · <a href="../../../../eszkoztar/python/kisokos/">Python-kisokos</a></p>
+</div>
 <h2 id="ismetlodo-tamadasok">Ismétlődő támadások</h2>
 <p>A while addig ismétli a behúzott utasításokat, amíg a feltétel igaz. Az and azt jelenti, hogy mindkét feltételnek teljesülnie kell.</p>
 <p>A következő függvényt a főprogram elé helyezd. A jobbra vezető ágban hívd meg a harc() függvényt.</p>
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">harc</span><span class="p">():</span>
-    <span class="n">szörny</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"név"</span><span class="p">:</span> <span class="s2">"Ork"</span><span class="p">,</span> <span class="s2">"életerő"</span><span class="p">:</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="mi">50</span><span class="p">)}</span>
+    <span class="n">szörny</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"név"</span><span class="p">:</span> <span class="s2">"Ork"</span><span class="p">,</span> <span class="s2">"életerő"</span><span class="p">:</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">70</span><span class="p">)}</span>
     <span class="k">while</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="n">támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span>
-        <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">támadás</span>
+        <span class="n">játékos_támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span>
+        <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">játékos_támadás</span>
         <span class="nb">print</span><span class="p">(</span><span class="s2">"Az ork életereje:"</span><span class="p">,</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">])</span>
         <span class="k">if</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
             <span class="nb">print</span><span class="p">(</span><span class="s2">"Győztél!"</span><span class="p">)</span>
             <span class="k">return</span>
-        <span class="n">támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
-        <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">támadás</span>
+        <span class="n">szörny_támadás</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+        <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">-=</span> <span class="n">szörny_támadás</span>
         <span class="nb">print</span><span class="p">(</span><span class="s2">"Életerőd:"</span><span class="p">,</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">])</span>
         <span class="k">if</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
             <span class="nb">print</span><span class="p">(</span><span class="s2">"Elbuktál!"</span><span class="p">)</span>
@@ -9422,7 +9450,17 @@
 <p class="admonition-title">Extra kihívás</p>
 <p>Próbálj ki más sebzési tartományokat.</p>
 </div>
-<p><a href="../06/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<h2 id="kapcsold-ossze-a-dontessel">Kapcsold össze a döntéssel</h2>
+<p>A jobbra vezető ágban a korábbi ork-kiírást cseréld erre:
+<div class="highlight"><pre><span></span><code><span class="k">elif</span> <span class="n">választás</span> <span class="o">==</span> <span class="s2">"2"</span><span class="p">:</span>
+    <span class="n">harc</span><span class="p">()</span>
+</code></pre></div></p>
+<p>A részlet az if ággal azonos behúzással kerüljön a döntés függvényébe.</p>
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>Jobbra indulva a harc automatikusan véget ér, amikor valamelyik életerő elfogy. Balra továbbra is 20 aranyat kapsz.</p>
+</div>
+<p><a href="../04/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../06/">Következő lecke →</a></p>
 
 
 

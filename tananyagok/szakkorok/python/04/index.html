@@ -9394,6 +9394,12 @@
 
 
 <h1 id="4-dontesek-es-elagazasok">4. Döntések és elágazások</h1>
+<div class="py-hero"><div><small>KALANDRA FEL! · 4. KÜLDETÉS</small><h2>Két út, két következmény</h2><p>if · elif · else</p></div><div class="py-terminal"><span>KÜLDETÉS 4/10</span><p>■■■■□□□□□□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/kisokos/">Python-kisokos</a></p>
+</div>
 <h2 id="egy-utelagazas">Egy útelágazás</h2>
 <p>Az if feltételt vizsgál. Az elif újabb lehetőséget ad, az else akkor fut, ha egyik korábbi feltétel sem igaz.</p>
 <p>A következő függvényt a főprogram elé illeszd, majd a karakter létrehozása után hívd meg.</p>
@@ -9408,11 +9414,11 @@
         <span class="nb">print</span><span class="p">(</span><span class="s2">"Egy ork áll előtted!"</span><span class="p">)</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="nb">print</span><span class="p">(</span><span class="s2">"Ismeretlen választás."</span><span class="p">)</span>
-
-<span class="c1"># A főprogramban, a karakter létrehozása után:</span>
-<span class="c1"># döntés_útelágazás()</span>
+        <span class="n">döntés_útelágazás</span><span class="p">()</span>
 </code></pre></div>
-<p>Az input szöveget ad vissza, ezért az "1" idézőjeles. A += növeli a korábbi értéket. A függvényhívás előtti # jelet ne másold a tényleges hívásba.</p>
+<p>Az input szöveget ad vissza, ezért az "1" idézőjeles. A += növeli a korábbi értéket. A fájl végén, a karakter létrehozása után hívd meg a függvényt:
+<div class="highlight"><pre><span></span><code><span class="n">döntés_útelágazás</span><span class="p">()</span>
+</code></pre></div></p>
 <details class="question">
 <summary>Ha 10 aranyad volt, mennyi lesz a kincs után?</summary>
 <p>30.</p>
@@ -9421,7 +9427,16 @@
 <p class="admonition-title">Extra kihívás</p>
 <p>Adj hozzá harmadik utat, amely 15 életerőt ad.</p>
 </div>
-<p><a href="../05/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<div class="py-terminal"><span>TERMINAL · MINTA</span><pre>1. Balra mész.
+2. Jobbra mész.
+Mit választasz? (1/2): 1
+Kincset találtál!</pre></div>
+
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>Próbáld ki az 1, 2 és 9 választást külön futtatásokban. A 9 után újra meg kell jelennie a menünek.</p>
+</div>
+<p><a href="../03/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../05/">Következő lecke →</a></p>
 
 
 

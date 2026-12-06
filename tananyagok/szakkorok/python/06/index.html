@@ -9416,13 +9416,16 @@
 
 
 <h1 id="6-szinek-ikonok-es-idozites">6. Színek, ikonok és időzítés</h1>
+<div class="py-hero"><div><small>KALANDRA FEL! · 6. KÜLDETÉS</small><h2>Életre kel a terminál</h2><p>import · sleep · Colorama</p></div><div class="py-terminal"><span>KÜLDETÉS 6/10</span><p>■■■■■■□□□□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/csomagok/">Csomagok telepítése</a> · <a href="../../../../eszkoztar/python/karakterek/">Ikonok és karakterek</a> · <a href="../../../../eszkoztar/python/szinek/">Színek és megjelenítés</a></p>
+</div>
 <h2 id="adj-idot-az-olvasasra">Adj időt az olvasásra!</h2>
 <p>A fájl elejére írd az import time sort. A támadások kiírása után helyezz el egy time.sleep(1) utasítást azonos behúzással. Ez egy másodperc várakozást jelent.</p>
 <h2 id="szines-szovegek">Színes szövegek</h2>
-<p>A VS Code termináljában (nem a Python-fájlban) futtasd:</p>
-<div class="highlight"><pre><span></span><code>python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>colorama
-</code></pre></div>
-<p>Ha Windows alatt a python parancs nem működik, próbáld a py -m pip install colorama parancsot. Ügyelj arra, hogy ugyanahhoz az értelmezőhöz telepíts, amelyikkel futtatsz.</p>
+<p>A telepítési parancsot a <a href="../../../../eszkoztar/python/csomagok/">csomagok telepítése</a> oldalon találod, ott másolható is. Ha már telepítve van, nem kell megismételni.</p>
 <p>A fájl elejére:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">colorama</span><span class="w"> </span><span class="kn">import</span> <span class="n">Fore</span><span class="p">,</span> <span class="n">init</span>
 <span class="n">init</span><span class="p">(</span><span class="n">autoreset</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -9441,7 +9444,16 @@
 <p class="admonition-title">Extra kihívás</p>
 <p>Színezd a saját és az ellenfél életerejét is, de szöveggel is jelezd, kihez tartozik.</p>
 </div>
-<p><a href="../07/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<p>A régi Fore, Style importot megtarthatod, csak egészítsd ki az init névvel. Az init hívás egyszer, az importok után legyen.</p>
+<div class="py-terminal"><span>TERMINAL · MINTA</span><pre>⚔️ Támadás! 12 sebzés.
+💥 Az ork visszatámad!
+🎉 Győztél!</pre></div>
+
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>A harc ugyanúgy működik, de színes és a kiírások között várakozik.</p>
+</div>
+<p><a href="../05/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../07/">Következő lecke →</a></p>
 
 
 

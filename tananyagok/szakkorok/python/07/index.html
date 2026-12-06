@@ -4242,10 +4242,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rajzolj-eleterosavot" class="md-nav__link">
+  <a href="#1-keszits-uj-fuggvenyt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rajzolj életerősávot!
+        1. Készíts új függvényt
       
     </span>
   </a>
@@ -4253,10 +4253,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#epitsd-be" class="md-nav__link">
+  <a href="#2-jegyezd-meg-a-kezdo-eleterot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Építsd be!
+        2. Jegyezd meg a kezdő életerőt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-mutasd-az-allapotot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Mutasd az állapotot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-karakteradatlap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Karakteradatlap
       
     </span>
   </a>
@@ -9293,10 +9315,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rajzolj-eleterosavot" class="md-nav__link">
+  <a href="#1-keszits-uj-fuggvenyt" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Rajzolj életerősávot!
+        1. Készíts új függvényt
       
     </span>
   </a>
@@ -9304,10 +9326,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#epitsd-be" class="md-nav__link">
+  <a href="#2-jegyezd-meg-a-kezdo-eleterot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Építsd be!
+        2. Jegyezd meg a kezdő életerőt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-mutasd-az-allapotot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Mutasd az állapotot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-karakteradatlap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Karakteradatlap
       
     </span>
   </a>
@@ -9416,33 +9460,58 @@
 
 
 <h1 id="7-eleterosav-es-karakteradatlap">7. Életerősáv és karakteradatlap</h1>
-<h2 id="rajzolj-eleterosavot">Rajzolj életerősávot!</h2>
-<p>A szöveget megszorozhatjuk egész számmal: a "█" * 4 eredménye négy teli négyzet.</p>
+<div class="py-hero"><div><small>KALANDRA FEL! · 7. KÜLDETÉS</small><h2>Látható állapotjelző</h2><p>paraméter · egész osztás</p></div><div class="py-terminal"><span>KÜLDETÉS 7/10</span><p>■■■■■■■□□□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/karakterek/">Ikonok és karakterek</a> · <a href="../../../../eszkoztar/python/szinek/">Színek és megjelenítés</a></p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Ha már elkészült a korábbi kalandjátékod</p>
+<p>Nem kell újrakezdened. A karakter, szörny, életerő és harc neveket megtartjuk. A fájlodról készíts biztonsági másolatot, mielőtt módosítod.</p>
+</div>
+<div class="py-terminal"><span>TERMINAL · MINTA</span><pre>Árnyék     35/50  ███████░░░
+Ork        24/60  ████░░░░░░</pre></div>
+
+<h2 id="1-keszits-uj-fuggvenyt">1. Készíts új függvényt</h2>
+<p>A főprogram elé, a többi függvénnyel azonos szintre írd:
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">életerősáv</span><span class="p">(</span><span class="n">aktuális</span><span class="p">,</span> <span class="n">maximum</span><span class="p">):</span>
     <span class="n">aktuális</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">min</span><span class="p">(</span><span class="n">aktuális</span><span class="p">,</span> <span class="n">maximum</span><span class="p">))</span>
     <span class="n">teli</span> <span class="o">=</span> <span class="n">aktuális</span> <span class="o">*</span> <span class="mi">10</span> <span class="o">//</span> <span class="n">maximum</span>
     <span class="k">return</span> <span class="s2">"█"</span> <span class="o">*</span> <span class="n">teli</span> <span class="o">+</span> <span class="s2">"░"</span> <span class="o">*</span> <span class="p">(</span><span class="mi">10</span> <span class="o">-</span> <span class="n">teli</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="n">életerősáv</span><span class="p">(</span><span class="mi">75</span><span class="p">,</span> <span class="mi">100</span><span class="p">))</span>
-</code></pre></div>
-<p>A függvény két adatot kap (paraméterek). A // egész osztást végez. A maximum legyen pozitív. A max és min megakadályozza, hogy a sáv túllépje a határokat.</p>
-<h2 id="epitsd-be">Építsd be!</h2>
-<p>A karakter létrehozása után: </p>
+</code></pre></div></p>
+<p>A karaktereket az eszköztárból másolhatod. A // egész osztás: 75 * 10 // 100 = 7. A maximum pozitív.</p>
+<h2 id="2-jegyezd-meg-a-kezdo-eleterot">2. Jegyezd meg a kezdő életerőt</h2>
+<p>A főprogramban közvetlenül a karakter létrehozása után, a döntés előtt:
 <div class="highlight"><pre><span></span><code><span class="n">karakter</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]</span> <span class="o">=</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span>
-</code></pre></div>
-<p>A harcban a szörny létrehozása után ugyanígy tárold a szörny kezdő életerejét. Mindkét támadás után jelenítsd meg az érintett szereplő állapotát:</p>
+</code></pre></div></p>
+<p>A harc függvényben közvetlenül a szörny létrehozása után (a függvény belsejében):
+<div class="highlight"><pre><span></span><code><span class="n">szörny</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]</span> <span class="o">=</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]</span>
+</code></pre></div></p>
+<h2 id="3-mutasd-az-allapotot">3. Mutasd az állapotot</h2>
+<p>A játékos támadása után, még a győzelemvizsgálat előtt:
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">életerősáv</span><span class="p">(</span><span class="n">szörny</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">],</span> <span class="n">szörny</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]))</span>
+</code></pre></div></p>
+<p>A szörny támadása után ugyanígy a karakter adataival:
 <div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">életerősáv</span><span class="p">(</span><span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">],</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]))</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Életerő:"</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">]))</span>
-</code></pre></div>
-<details class="question">
-<summary>Hány teli négyzet lesz 50/100 esetén?</summary>
-<p>Öt.</p>
-</details>
-<div class="admonition tip">
-<p class="admonition-title">Extra kihívás</p>
-<p>Készíts karakteradatlap() függvényt, amely a nevet, aranyat és életerősávot együtt írja ki.</p>
+</code></pre></div></p>
+<h2 id="4-karakteradatlap">4. Karakteradatlap</h2>
+<p>Új függvény a főprogram előtt:
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">karakteradatlap</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">karakter</span><span class="p">[</span><span class="s2">"név"</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Arany:"</span><span class="p">,</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"arany"</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">életerősáv</span><span class="p">(</span><span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">],</span> <span class="n">karakter</span><span class="p">[</span><span class="s2">"max_életerő"</span><span class="p">]))</span>
+</code></pre></div></p>
+<p>A főprogramban a maximum beállítása után hívd meg: karakteradatlap().</p>
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>Kezdetben tíz teli jel látható. Sebzéskor fogy a sáv, vereségkor üres. A bal út is működik.</p>
 </div>
-<p><a href="../08/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<details class="question">
+<summary>Miért tároljuk külön a maximumot?</summary>
+<p>A pillanatnyi életerő változik, de a sáv viszonyítási alapja állandó.</p>
+</details>
+<p><a href="../06/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../08/">Következő lecke →</a></p>
 
 
 

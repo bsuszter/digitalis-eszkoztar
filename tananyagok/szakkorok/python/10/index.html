@@ -9394,6 +9394,12 @@
 
 
 <h1 id="10-valtozatos-ellenfelek">10. Változatos ellenfelek</h1>
+<div class="py-hero"><div><small>KALANDRA FEL! · 10. KÜLDETÉS</small><h2>Új ellenfelek minden játékban</h2><p>random.choice · paraméter</p></div><div class="py-terminal"><span>KÜLDETÉS 10/10</span><p>■■■■■■■■■■</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/kisokos/">Python-kisokos</a></p>
+</div>
 <h2 id="ne-mindig-ork-legyen">Ne mindig ork legyen!</h2>
 <p>A függvény paraméterei segítségével különböző ellenfeleket hozhatunk létre.</p>
 <div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">ellenfél_létrehozása</span><span class="p">(</span><span class="n">név</span><span class="p">,</span> <span class="n">minimum</span><span class="p">,</span> <span class="n">maximum</span><span class="p">):</span>
@@ -9403,6 +9409,8 @@
 <p>A harc függvény első sorában lévő szörny-létrehozást cseréld le. A random.choice egy lista egyik elemét választja ki:</p>
 <div class="highlight"><pre><span></span><code><span class="n">név</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">choice</span><span class="p">([</span><span class="s2">"Ork"</span><span class="p">,</span> <span class="s2">"Troll"</span><span class="p">,</span> <span class="s2">"Farkas"</span><span class="p">])</span>
 <span class="k">if</span> <span class="n">név</span> <span class="o">==</span> <span class="s2">"Troll"</span><span class="p">:</span>
+    <span class="n">szörny</span> <span class="o">=</span> <span class="n">ellenfél_létrehozása</span><span class="p">(</span><span class="n">név</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">80</span><span class="p">)</span>
+<span class="k">elif</span> <span class="n">név</span> <span class="o">==</span> <span class="s2">"Ork"</span><span class="p">:</span>
     <span class="n">szörny</span> <span class="o">=</span> <span class="n">ellenfél_létrehozása</span><span class="p">(</span><span class="n">név</span><span class="p">,</span> <span class="mi">50</span><span class="p">,</span> <span class="mi">70</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="n">szörny</span> <span class="o">=</span> <span class="n">ellenfél_létrehozása</span><span class="p">(</span><span class="n">név</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">50</span><span class="p">)</span>
@@ -9411,13 +9419,17 @@
 <p>A harci kiírásokban az Ork szót cseréld az aktuális szörny nevére.</p>
 <details class="question">
 <summary>Melyik paraméter határozza meg a legnagyobb kezdő életerőt?</summary>
-<p>A maximum.</p>
+<p>A maximum nevű paraméter.</p>
 </details>
 <div class="admonition tip">
 <p class="admonition-title">Extra kihívás</p>
 <p>Adj minden ellenféltípusnak külön sebzési tartományt.</p>
 </div>
-<p><a href="../">Tartalomjegyzék</a></p>
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>Többször indítsd újra a játékot, és válaszd a jobb utat. A név és a kezdő életerő változhat; az életerősáv mindig teljesen indul.</p>
+</div>
+<p><a href="../09/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a></p>
 
 
 

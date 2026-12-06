@@ -9438,34 +9438,45 @@
 
 
 <h1 id="3-a-karakter-letrehozasa">3. A karakter létrehozása</h1>
+<div class="py-hero"><div><small>KALANDRA FEL! · 3. KÜLDETÉS</small><h2>A hős adatai egy helyen</h2><p>random · dict · def · return</p></div><div class="py-terminal"><span>KÜLDETÉS 3/10</span><p>■■■□□□□□□□</p></div></div>
+
+<div class="admonition tip">
+<p class="admonition-title">Műhelysegítség</p>
+<p><a href="../../../../eszkoztar/python/kisokos/">Python-kisokos</a></p>
+</div>
 <h2 id="a-karakter-adatai">A karakter adatai</h2>
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 
 <span class="n">név</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Add meg a karaktered nevét: "</span><span class="p">)</span>
-<span class="n">életerő</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+<span class="n">életerő</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">51</span><span class="p">)</span>
 <span class="n">karakter</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"név"</span><span class="p">:</span> <span class="n">név</span><span class="p">,</span> <span class="s2">"életerő"</span><span class="p">:</span> <span class="n">életerő</span><span class="p">,</span> <span class="s2">"tárgyak"</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">"arany"</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">karakter</span><span class="p">[</span><span class="s2">"életerő"</span><span class="p">])</span>
 </code></pre></div>
 <p>A név szöveg (str), az életerő és az arany egész szám (int). A randint mindkét határértéket választhatja. A szótár (dict) kulcs–érték párokat tárol; a tárgyak egyelőre üres listát alkotnak.</p>
 <h2 id="szervezzuk-fuggvenybe">Szervezzük függvénybe!</h2>
+<p>Most cseréld le az előző próbakódot az alábbira; ne legyen két karakterbekérés.</p>
 <p>A def létrehoz egy függvényt. A behúzott sorok tartoznak hozzá. A return visszaadja az elkészült karaktert.</p>
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">karakter_letrehozasa</span><span class="p">():</span>
     <span class="n">név</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Add meg a karaktered nevét: "</span><span class="p">)</span>
-    <span class="n">életerő</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+    <span class="n">életerő</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">50</span><span class="p">,</span> <span class="mi">51</span><span class="p">)</span>
     <span class="k">return</span> <span class="p">{</span><span class="s2">"név"</span><span class="p">:</span> <span class="n">név</span><span class="p">,</span> <span class="s2">"életerő"</span><span class="p">:</span> <span class="n">életerő</span><span class="p">,</span> <span class="s2">"tárgyak"</span><span class="p">:</span> <span class="p">[],</span> <span class="s2">"arany"</span><span class="p">:</span> <span class="mi">0</span><span class="p">}</span>
 
 <span class="n">karakter</span> <span class="o">=</span> <span class="n">karakter_letrehozasa</span><span class="p">()</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">karakter</span><span class="p">[</span><span class="s1">'név'</span><span class="p">]</span><span class="si">}</span><span class="s2">, a kalandod elkezdődik!"</span><span class="p">)</span>
 </code></pre></div>
 <h2 id="probald-ki">Próbáld ki!</h2>
-<p>Adj a karakternek 10 kezdő aranyat. Futtasd többször a programot.</p>
+<p>Próbaképpen adj a karakternek 10 kezdő aranyat, majd állítsd vissza nullára. Futtasd többször a programot.</p>
 <details class="question">
 <summary>Miért nem mindig ugyanannyi az életerő?</summary>
 <p>A random.randint minden híváskor új véletlen egész számot választ.</p>
 </details>
-<p><a href="../04/">Következő lecke →</a> · <a href="../">Tartalomjegyzék</a></p>
+<div class="admonition success">
+<p class="admonition-title">Ellenőrzés</p>
+<p>A karakter neve egyszer kerül bekérésre, az életerő 50 vagy 51. A későbbi leckékben a karakter szótárát használjuk.</p>
+</div>
+<p><a href="../02/">← Előző lecke</a> · <a href="../">Tartalomjegyzék</a> · <a href="../04/">Következő lecke →</a></p>
 
 
 
