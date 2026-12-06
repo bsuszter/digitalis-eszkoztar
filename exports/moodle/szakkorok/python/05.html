@@ -1,0 +1,32 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 14px 36px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.75;color:#263746">
+<h1 style="font-size:2rem;color:#245779;line-height:1.25">5. A harcrendszer</h1>
+<div style="background:#172c40;color:#fff;padding:24px;border-radius:16px;margin:18px 0"><div><small style="color:#ffdc70;font-weight:bold">KALANDRA FEL! · 5. KÜLDETÉS</small><h2 style="color:#fff;font-size:1.6rem;margin:10px 0">Automatikus párbaj</h2><p>while · and · return</p></div><div style="background:#101d2c;color:#ffdc70;padding:14px;border-radius:10px"><span>KÜLDETÉS 5/10</span><p>■■■■■□□□□□</p></div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Műhelysegítség</strong><div><a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/hibakereses/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Hibakeresés</a> · <a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/kisokos/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Python-kisokos</a></div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">Ismétlődő támadások</h2>
+<p style="margin:14px 0 20px">A while addig ismétli a behúzott utasításokat, amíg a feltétel igaz. Az and azt jelenti, hogy mindkét feltételnek teljesülnie kell.</p>
+<p style="margin:14px 0 20px">A következő függvényt a főprogram elé helyezd. A jobbra vezető ágban hívd meg a harc() függvényt.</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">def harc():
+    szörny = {"név": "Ork", "életerő": random.randint(50, 70)}
+    while szörny["életerő"] &gt; 0 and karakter["életerő"] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny["életerő"] -= játékos_támadás
+        print("Az ork életereje:", szörny["életerő"])
+        if szörny["életerő"] &lt;= 0:
+            print("Győztél!")
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter["életerő"] -= szörny_támadás
+        print("Életerőd:", karakter["életerő"])
+        if karakter["életerő"] &lt;= 0:
+            print("Elbuktál!")
+            return</code></pre>
+<p style="margin:14px 0 20px">A return itt befejezi a függvényt. Az ork már nem támadhat vissza, ha legyőzted.</p>
+<details style="background:#fff7e8;border-left:5px solid #cb942c;padding:14px;border-radius:10px;margin:20px 0"><summary style="cursor:pointer;font-weight:bold">Mi történik, ha az ork életereje 8 és a sebzés 12?</summary><p>Az érték -4 lesz, a feltétel teljesül, a harc véget ér.</p></details>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Extra kihívás</strong><div>Próbálj ki más sebzési tartományokat.</div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">Kapcsold össze a döntéssel</h2>
+<p style="margin:14px 0 20px">A jobbra vezető ágban a korábbi ork-kiírást cseréld erre:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">elif választás == "2":
+    harc()</code></pre>
+<p style="margin:14px 0 20px">A részlet az if ággal azonos behúzással kerüljön a döntés függvényébe.</p>
+<div style="background:#ecf8f1;border-left:5px solid #45946f;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Ellenőrzés</strong><div>Jobbra indulva a harc automatikusan véget ér, amikor valamelyik életerő elfogy. Balra továbbra is 20 aranyat kapsz.</div></div>
+</div>

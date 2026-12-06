@@ -1,0 +1,27 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 14px 36px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.75;color:#263746">
+<h1 style="font-size:2rem;color:#245779;line-height:1.25">9. Interaktív harcrendszer</h1>
+<div style="background:#172c40;color:#fff;padding:24px;border-radius:16px;margin:18px 0"><div><small style="color:#ffdc70;font-weight:bold">KALANDRA FEL! · 9. KÜLDETÉS</small><h2 style="color:#fff;font-size:1.6rem;margin:10px 0">A játékos irányít</h2><p>continue · döntés</p></div><div style="background:#101d2c;color:#ffdc70;padding:14px;border-radius:10px"><span>KÜLDETÉS 9/10</span><p>■■■■■■■■■□</p></div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Műhelysegítség</strong><div><a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/hibakereses/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Hibakeresés</a></div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">1. Új döntés minden fordulóban</h2>
+<div style="background:#101d2c;color:#b9e8ca;padding:18px;border-radius:12px;margin:20px 0"><span>TERMINAL · MINTA</span><pre style="color:#b9e8ca;background:transparent;white-space:pre-wrap;font:17px/1.6 Consolas,monospace;margin:10px 0">1. Támadás | 2. Gyógyital | 3. Menekülés: 2
+Gyógyultál!</pre></div>
+<p style="margin:14px 0 20px">A harc while ciklusában cseréld le a játékos támadását (a sebzés kiszámítását, levonását, kiírását és az utána lévő várakozást) az alábbi részletre. A teljes részlet a while belsejébe kerüljön, tehát még egy szinttel beljebb.</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">választás = input("1. Támadás | 2. Gyógyital | 3. Menekülés: ")
+if választás == "1":
+    játékos_támadás = random.randint(5, 15)
+    szörny["életerő"] -= játékos_támadás
+    print("Sebzés:", játékos_támadás)
+    print(életerősáv(szörny["életerő"], szörny["max_életerő"]))
+elif választás == "2":
+    if not gyógyítás():
+        continue
+elif választás == "3":
+    print("Elmenekültél!")
+    return
+else:
+    print("Válassz 1, 2 vagy 3 közül!")
+    continue</code></pre>
+<p style="margin:14px 0 20px">A régi győzelemvizsgálat és a szörny visszatámadása maradjon a részlet után, a while belsejében. A continue új fordulót kezd; hibás választás vagy hiányzó ital nem kerül fordulóba.</p>
+<div style="background:#ecf8f1;border-left:5px solid #45946f;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Ellenőrzés</strong><div>Próbáld ki a támadást, a gyógyitalt kétszer, a hibás választást és a menekülést. A legyőzött ellenfél nem támadhat vissza.</div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Extra kihívás</strong><div>Hozd vissza a színes kiírásokat a támadásnál, vagy adj hozzá védekezést.</div></div>
+</div>

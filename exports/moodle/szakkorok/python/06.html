@@ -1,0 +1,24 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 14px 36px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.75;color:#263746">
+<h1 style="font-size:2rem;color:#245779;line-height:1.25">6. Színek, ikonok és időzítés</h1>
+<div style="background:#172c40;color:#fff;padding:24px;border-radius:16px;margin:18px 0"><div><small style="color:#ffdc70;font-weight:bold">KALANDRA FEL! · 6. KÜLDETÉS</small><h2 style="color:#fff;font-size:1.6rem;margin:10px 0">Életre kel a terminál</h2><p>import · sleep · Colorama</p></div><div style="background:#101d2c;color:#ffdc70;padding:14px;border-radius:10px"><span>KÜLDETÉS 6/10</span><p>■■■■■■□□□□</p></div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Műhelysegítség</strong><div><a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/csomagok/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Csomagok telepítése</a> · <a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/karakterek/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Ikonok és karakterek</a> · <a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/szinek/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Színek és megjelenítés</a></div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">Adj időt az olvasásra!</h2>
+<p style="margin:14px 0 20px">A fájl elejére írd az import time sort. A támadások kiírása után helyezz el egy time.sleep(1) utasítást azonos behúzással. Ez egy másodperc várakozást jelent.</p>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">Színes szövegek</h2>
+<p style="margin:14px 0 20px">A telepítési parancsot a <a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/csomagok/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">csomagok telepítése</a> oldalon találod, ott másolható is. Ha már telepítve van, nem kell megismételni.</p>
+<p style="margin:14px 0 20px">A fájl elejére:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">from colorama import Fore, init
+init(autoreset=True)</code></pre>
+<p style="margin:14px 0 20px">A harc kiírásait módosítsd például így:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">print(Fore.GREEN + "⚔️ Támadás!")
+print(Fore.RED + "💥 Az ork visszatámad!")
+print(Fore.CYAN + "🎉 Győztél!")</code></pre>
+<p style="margin:14px 0 20px">Az autoreset visszaállítja a színt a kiírás után. Windows alatt a Win+. billentyűkkel választhatsz emojit. A megjelenés a termináltól függ.</p>
+<details style="background:#fff7e8;border-left:5px solid #cb942c;padding:14px;border-radius:10px;margin:20px 0"><summary style="cursor:pointer;font-weight:bold">Mi a különbség a time.sleep(1) és time.sleep(0.5) között?</summary><p>Az utóbbi fél másodpercet vár.</p></details>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Extra kihívás</strong><div>Színezd a saját és az ellenfél életerejét is, de szöveggel is jelezd, kihez tartozik.</div></div>
+<p style="margin:14px 0 20px">A régi Fore, Style importot megtarthatod, csak egészítsd ki az init névvel. Az init hívás egyszer, az importok után legyen.</p>
+<div style="background:#101d2c;color:#b9e8ca;padding:18px;border-radius:12px;margin:20px 0"><span>TERMINAL · MINTA</span><pre style="color:#b9e8ca;background:transparent;white-space:pre-wrap;font:17px/1.6 Consolas,monospace;margin:10px 0">⚔️ Támadás! 12 sebzés.
+💥 Az ork visszatámad!
+🎉 Győztél!</pre></div>
+<div style="background:#ecf8f1;border-left:5px solid #45946f;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Ellenőrzés</strong><div>A harc ugyanúgy működik, de színes és a kiírások között várakozik.</div></div>
+</div>

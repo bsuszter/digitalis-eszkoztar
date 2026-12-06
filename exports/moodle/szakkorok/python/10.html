@@ -1,0 +1,23 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 14px 36px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.75;color:#263746">
+<h1 style="font-size:2rem;color:#245779;line-height:1.25">10. Változatos ellenfelek</h1>
+<div style="background:#172c40;color:#fff;padding:24px;border-radius:16px;margin:18px 0"><div><small style="color:#ffdc70;font-weight:bold">KALANDRA FEL! · 10. KÜLDETÉS</small><h2 style="color:#fff;font-size:1.6rem;margin:10px 0">Új ellenfelek minden játékban</h2><p>random.choice · paraméter</p></div><div style="background:#101d2c;color:#ffdc70;padding:14px;border-radius:10px"><span>KÜLDETÉS 10/10</span><p>■■■■■■■■■■</p></div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Műhelysegítség</strong><div><a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/kisokos/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Python-kisokos</a></div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">Ne mindig ork legyen!</h2>
+<p style="margin:14px 0 20px">A függvény paraméterei segítségével különböző ellenfeleket hozhatunk létre.</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">def ellenfél_létrehozása(név, minimum, maximum):
+    életerő = random.randint(minimum, maximum)
+    return {"név": név, "életerő": életerő, "max_életerő": életerő}</code></pre>
+<p style="margin:14px 0 20px">A harc függvény első sorában lévő szörny-létrehozást cseréld le. A random.choice egy lista egyik elemét választja ki:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">név = random.choice(["Ork", "Troll", "Farkas"])
+if név == "Troll":
+    szörny = ellenfél_létrehozása(név, 60, 80)
+elif név == "Ork":
+    szörny = ellenfél_létrehozása(név, 50, 70)
+else:
+    szörny = ellenfél_létrehozása(név, 30, 50)
+print("Ellenfeled:", szörny["név"])</code></pre>
+<p style="margin:14px 0 20px">A harci kiírásokban az Ork szót cseréld az aktuális szörny nevére.</p>
+<details style="background:#fff7e8;border-left:5px solid #cb942c;padding:14px;border-radius:10px;margin:20px 0"><summary style="cursor:pointer;font-weight:bold">Melyik paraméter határozza meg a legnagyobb kezdő életerőt?</summary><p>A maximum nevű paraméter.</p></details>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Extra kihívás</strong><div>Adj minden ellenféltípusnak külön sebzési tartományt.</div></div>
+<div style="background:#ecf8f1;border-left:5px solid #45946f;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Ellenőrzés</strong><div>Többször indítsd újra a játékot, és válaszd a jobb utat. A név és a kezdő életerő változhat; az életerősáv mindig teljesen indul.</div></div>
+</div>

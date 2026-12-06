@@ -1,0 +1,29 @@
+<div style="max-width:960px;margin:0 auto;padding:8px 14px 36px;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.75;color:#263746">
+<h1 style="font-size:2rem;color:#245779;line-height:1.25">8. A karakter hátizsákja</h1>
+<div style="background:#172c40;color:#fff;padding:24px;border-radius:16px;margin:18px 0"><div><small style="color:#ffdc70;font-weight:bold">KALANDRA FEL! · 8. KÜLDETÉS</small><h2 style="color:#fff;font-size:1.6rem;margin:10px 0">Használható tárgyak</h2><p>lista · append · remove</p></div><div style="background:#101d2c;color:#ffdc70;padding:14px;border-radius:10px"><span>KÜLDETÉS 8/10</span><p>■■■■■■■■□□</p></div></div>
+<div style="background:#eef6fc;border-left:5px solid #3777a0;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Műhelysegítség</strong><div><a href="https://bsuszter.github.io/digitalis-eszkoztar/eszkoztar/python/kisokos/" target="_blank" rel="noopener noreferrer" style="color:#245779;font-weight:bold">Python-kisokos</a></div></div>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">1. Tárgyak a hátizsákban</h2>
+<p style="margin:14px 0 20px">A lista több adatot tárol. Az append hozzáad, a remove eltávolít, az in megvizsgálja, szerepel-e benne.</p>
+<p style="margin:14px 0 20px">A főprogramban a karakter létrehozása és a maximum beállítása után, a döntés előtt adj egy kezdő gyógyitalt:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">karakter["tárgyak"].append("Gyógyital")</code></pre>
+<p style="margin:14px 0 20px">Így a jobbra vezető úton is lesz használható ital. A kincses ágon adhatsz még egyet.</p>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">2. Mutasd meg a hátizsákot</h2>
+<p style="margin:14px 0 20px">A karakteradatlap függvény végére, behúzva:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">print("Hátizsák:", karakter["tárgyak"])</code></pre>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">3. Gyógyítás</h2>
+<p style="margin:14px 0 20px">Új függvény a főprogram előtt:</p>
+<pre oncopy="return false" oncut="return false" oncontextmenu="return false" style="font:17px/1.65 Consolas,monospace;white-space:pre;overflow-x:auto;background:#182f42;color:#f4fbff;padding:18px;border-radius:12px;margin:20px 0;user-select:none;-webkit-user-select:none"><code style="background:transparent;color:inherit;user-select:none;-webkit-user-select:none">def gyógyítás():
+    if "Gyógyital" in karakter["tárgyak"]:
+        karakter["tárgyak"].remove("Gyógyital")
+        karakter["életerő"] = min(karakter["max_életerő"], karakter["életerő"] + 20)
+        print("Gyógyultál!")
+        return True
+    print("Nincs gyógyitalod.")
+    return False</code></pre>
+<p style="margin:14px 0 20px">A min megakadályozza a túltöltést. A True sikeres, a False sikertelen használatot jelez.</p>
+<h2 style="font-size:1.45rem;color:#245779;background:#eaf3fb;border-left:6px solid #3777a0;padding:14px 18px;border-radius:12px;margin:32px 0 18px">4. Teszteld külön</h2>
+<p style="margin:14px 0 20px">A főprogramban ideiglenesen, a döntés előtt csökkentsd az életerőt 25-tel, hívd meg kétszer a gyógyítás() függvényt, és írd ki az életerőt. A tesztsorokat utána töröld.</p>
+<div style="background:#101d2c;color:#b9e8ca;padding:18px;border-radius:12px;margin:20px 0"><span>TERMINAL · MINTA</span><pre style="color:#b9e8ca;background:transparent;white-space:pre-wrap;font:17px/1.6 Consolas,monospace;margin:10px 0">Gyógyultál!
+Nincs gyógyitalod.</pre></div>
+<div style="background:#ecf8f1;border-left:5px solid #45946f;padding:14px 18px;border-radius:10px;margin:20px 0"><strong>Ellenőrzés</strong><div>Az első használat 20 életerőt ad, a második nem változtat semmit. A következő leckében harc közben használjuk.</div></div>
+</div>
