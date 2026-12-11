@@ -1,0 +1,630 @@
+<div style="max-width:980px;margin:auto;font:17px/1.6 Arial,sans-serif;color:#263746">
+<div style="background:#172c40;color:white;padding:24px;border-radius:16px"><small style="color:#ffdc70">TANÁRI SEGÉDANYAG · 0–10. LECKE</small><h2 style="color:white">Python – Kalandra fel! | Kódgyűjtemény</h2><p>A leckék kódrészletei és összeállított teljes programjai. A kód kijelölhető és másolható.</p></div>
+<p style="background:#fff7e8;padding:14px;border-radius:10px">Csak tanári használatra. A részletek a repós leckékből származnak; a teljes programok azok alapján összeállított referenciaváltozatok. A 6. leckétől Colorama szükséges. A teljes változatok szintaktikai ellenőrzésen átmentek, teljes futtatási teszt nem történt.</p>
+<p><a href="#l0">0. lecke</a> · <a href="#l1">1. lecke</a> · <a href="#l2">2. lecke</a> · <a href="#l3">3. lecke</a> · <a href="#l4">4. lecke</a> · <a href="#l5">5. lecke</a> · <a href="#l6">6. lecke</a> · <a href="#l7">7. lecke</a> · <a href="#l8">8. lecke</a> · <a href="#l9">9. lecke</a> · <a href="#l10">10. lecke</a></p>
+<h2 id="l0" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">0. Python és Visual Studio Code</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kódrészlet</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(&quot;Kalandra fel!&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(&quot;Kalandra fel!&quot;)</code></pre></details>
+<h2 id="l1" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">1. Bevezetés a Python programozásba</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kódrészlet</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent"># A játék kezdete
+print(&quot;Üdvözöllek a kalandjátékban!&quot;)
+print(&quot;Egy sötét erdőben találod magad.&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent"># A játék kezdete
+print(&quot;Üdvözöllek a kalandjátékban!&quot;)
+print(&quot;Egy sötét erdőben találod magad.&quot;)</code></pre></details>
+<h2 id="l2" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">2. Szöveges kalandjáték</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kódrészlet</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">név = input(&quot;Add meg a karaktered nevét: &quot;)
+print(f&quot;Szia, {név}!&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent"># A játék kezdete
+print(&quot;Üdvözöllek a kalandjátékban!&quot;)
+print(&quot;Egy sötét erdőben találod magad.&quot;)
+név = input(&quot;Add meg a karaktered nevét: &quot;)
+print(f&quot;Szia, {név}!&quot;)</code></pre></details>
+<h2 id="l3" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">3. A karakter létrehozása</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Próbakód</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+
+név = input(&quot;Add meg a karaktered nevét: &quot;)
+életerő = random.randint(50, 51)
+karakter = {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+print(karakter[&quot;életerő&quot;])</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Függvényes változat</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+karakter = karakter_letrehozasa()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+karakter = karakter_letrehozasa()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)</code></pre></details>
+<h2 id="l4" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">4. Döntések és elágazások</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Új függvény</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        print(&quot;Egy ork áll előtted!&quot;)
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Hívás a főprogramban</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">döntés_útelágazás()</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        print(&quot;Egy ork áll előtted!&quot;)
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+karakter = karakter_letrehozasa()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l5" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">5. A harcrendszer</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Harci függvény</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(&quot;Az ork életereje:&quot;, szörny[&quot;életerő&quot;])
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">A döntés jobbra ága – behúzandó</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">elif választás == &quot;2&quot;:
+    harc()</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(&quot;Az ork életereje:&quot;, szörny[&quot;életerő&quot;])
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l6" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">6. Színek, ikonok és időzítés</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Import és inicializálás</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">from colorama import Fore, init
+init(autoreset=True)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kiírási példák</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(Fore.GREEN + &quot;⚔️ Támadás!&quot;)
+print(Fore.RED + &quot;💥 Az ork visszatámad!&quot;)
+print(Fore.CYAN + &quot;🎉 Győztél!&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kiegészítő sorok a lecke szövegéből</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import time
+# A támadások után:
+time.sleep(1)</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Telepítés – terminálban</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">python -m pip install --user colorama</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, init
+init(autoreset=True)
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(Fore.GREEN + f&quot;⚔️ Támadás! {játékos_támadás} sebzés.&quot;)
+        print(&quot;Az ork életereje:&quot;, szörny[&quot;életerő&quot;])
+        time.sleep(1)
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;🎉 Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;💥 Az ork {szörny_támadás} sebzést okozott.&quot;)
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        time.sleep(1)
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l7" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">7. Életerősáv és karakteradatlap</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Új függvény</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def életerősáv(aktuális, maximum):
+    aktuális = max(0, min(aktuális, maximum))
+    teli = aktuális * 10 // maximum
+    return &quot;█&quot; * teli + &quot;░&quot; * (10 - teli)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Főprogram</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">karakter[&quot;max_életerő&quot;] = karakter[&quot;életerő&quot;]</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Harc eleje</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">szörny[&quot;max_életerő&quot;] = szörny[&quot;életerő&quot;]</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Játékos támadása után</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Szörny támadása után</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Karakteradatlap</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def karakteradatlap():
+    print(karakter[&quot;név&quot;])
+    print(&quot;Arany:&quot;, karakter[&quot;arany&quot;])
+    print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Adatlap meghívása</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">karakteradatlap()</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, init
+init(autoreset=True)
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def életerősáv(aktuális, maximum):
+    aktuális = max(0, min(aktuális, maximum))
+    teli = aktuális * 10 // maximum
+    return &quot;█&quot; * teli + &quot;░&quot; * (10 - teli)
+
+def karakteradatlap():
+    print(karakter[&quot;név&quot;])
+    print(&quot;Arany:&quot;, karakter[&quot;arany&quot;])
+    print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    szörny[&quot;max_életerő&quot;] = szörny[&quot;életerő&quot;]
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(Fore.GREEN + f&quot;⚔️ Támadás! {játékos_támadás} sebzés.&quot;)
+        print(&quot;Az ork életereje:&quot;, szörny[&quot;életerő&quot;])
+        print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;🎉 Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;💥 Az ork {szörny_támadás} sebzést okozott.&quot;)
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+karakter[&quot;max_életerő&quot;] = karakter[&quot;életerő&quot;]
+karakteradatlap()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l8" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">8. A karakter hátizsákja</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Főprogram – adatlap előtt</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">karakter[&quot;tárgyak&quot;].append(&quot;Gyógyital&quot;)</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Adatlap végére</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(&quot;Hátizsák:&quot;, karakter[&quot;tárgyak&quot;])</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Új függvény</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def gyógyítás():
+    if &quot;Gyógyital&quot; in karakter[&quot;tárgyak&quot;]:
+        karakter[&quot;tárgyak&quot;].remove(&quot;Gyógyital&quot;)
+        karakter[&quot;életerő&quot;] = min(karakter[&quot;max_életerő&quot;], karakter[&quot;életerő&quot;] + 20)
+        print(&quot;Gyógyultál!&quot;)
+        return True
+    print(&quot;Nincs gyógyitalod.&quot;)
+    return False</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, init
+init(autoreset=True)
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def életerősáv(aktuális, maximum):
+    aktuális = max(0, min(aktuális, maximum))
+    teli = aktuális * 10 // maximum
+    return &quot;█&quot; * teli + &quot;░&quot; * (10 - teli)
+
+def karakteradatlap():
+    print(karakter[&quot;név&quot;])
+    print(&quot;Arany:&quot;, karakter[&quot;arany&quot;])
+    print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+    print(&quot;Hátizsák:&quot;, karakter[&quot;tárgyak&quot;])
+
+def gyógyítás():
+    if &quot;Gyógyital&quot; in karakter[&quot;tárgyak&quot;]:
+        karakter[&quot;tárgyak&quot;].remove(&quot;Gyógyital&quot;)
+        karakter[&quot;életerő&quot;] = min(karakter[&quot;max_életerő&quot;], karakter[&quot;életerő&quot;] + 20)
+        print(&quot;Gyógyultál!&quot;)
+        return True
+    print(&quot;Nincs gyógyitalod.&quot;)
+    return False
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    szörny[&quot;max_életerő&quot;] = szörny[&quot;életerő&quot;]
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(Fore.GREEN + f&quot;⚔️ Támadás! {játékos_támadás} sebzés.&quot;)
+        print(&quot;Az ork életereje:&quot;, szörny[&quot;életerő&quot;])
+        print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;🎉 Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;💥 Az ork {szörny_támadás} sebzést okozott.&quot;)
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+karakter[&quot;max_életerő&quot;] = karakter[&quot;életerő&quot;]
+karakter[&quot;tárgyak&quot;].append(&quot;Gyógyital&quot;)
+karakteradatlap()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l9" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">9. Interaktív harcrendszer</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">A while belsejébe – behúzandó</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">választás = input(&quot;1. Támadás | 2. Gyógyital | 3. Menekülés: &quot;)
+if választás == &quot;1&quot;:
+    játékos_támadás = random.randint(5, 15)
+    szörny[&quot;életerő&quot;] -= játékos_támadás
+    print(&quot;Sebzés:&quot;, játékos_támadás)
+    print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))
+elif választás == &quot;2&quot;:
+    if not gyógyítás():
+        continue
+elif választás == &quot;3&quot;:
+    print(&quot;Elmenekültél!&quot;)
+    return
+else:
+    print(&quot;Válassz 1, 2 vagy 3 közül!&quot;)
+    continue</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, init
+init(autoreset=True)
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def életerősáv(aktuális, maximum):
+    aktuális = max(0, min(aktuális, maximum))
+    teli = aktuális * 10 // maximum
+    return &quot;█&quot; * teli + &quot;░&quot; * (10 - teli)
+
+def karakteradatlap():
+    print(karakter[&quot;név&quot;])
+    print(&quot;Arany:&quot;, karakter[&quot;arany&quot;])
+    print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+    print(&quot;Hátizsák:&quot;, karakter[&quot;tárgyak&quot;])
+
+def gyógyítás():
+    if &quot;Gyógyital&quot; in karakter[&quot;tárgyak&quot;]:
+        karakter[&quot;tárgyak&quot;].remove(&quot;Gyógyital&quot;)
+        karakter[&quot;életerő&quot;] = min(karakter[&quot;max_életerő&quot;], karakter[&quot;életerő&quot;] + 20)
+        print(&quot;Gyógyultál!&quot;)
+        return True
+    print(&quot;Nincs gyógyitalod.&quot;)
+    return False
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    szörny[&quot;max_életerő&quot;] = szörny[&quot;életerő&quot;]
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        választás = input(&quot;1. Támadás | 2. Gyógyital | 3. Menekülés: &quot;)
+        if választás == &quot;1&quot;:
+            játékos_támadás = random.randint(5, 15)
+            szörny[&quot;életerő&quot;] -= játékos_támadás
+            print(&quot;Sebzés:&quot;, játékos_támadás)
+            print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))
+        elif választás == &quot;2&quot;:
+            if not gyógyítás():
+                continue
+        elif választás == &quot;3&quot;:
+            print(&quot;Elmenekültél!&quot;)
+            return
+        else:
+            print(&quot;Válassz 1, 2 vagy 3 közül!&quot;)
+            continue
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;🎉 Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;💥 Az ork {szörny_támadás} sebzést okozott.&quot;)
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+karakter[&quot;max_életerő&quot;] = karakter[&quot;életerő&quot;]
+karakter[&quot;tárgyak&quot;].append(&quot;Gyógyital&quot;)
+karakteradatlap()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2 id="l10" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">10. Változatos ellenfelek</h2>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Új függvény</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">def ellenfél_létrehozása(név, minimum, maximum):
+    életerő = random.randint(minimum, maximum)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;max_életerő&quot;: életerő}</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">A harc elejére – behúzandó</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">név = random.choice([&quot;Ork&quot;, &quot;Troll&quot;, &quot;Farkas&quot;])
+if név == &quot;Troll&quot;:
+    szörny = ellenfél_létrehozása(név, 60, 80)
+elif név == &quot;Ork&quot;:
+    szörny = ellenfél_létrehozása(név, 50, 70)
+else:
+    szörny = ellenfél_létrehozása(név, 30, 50)
+print(&quot;Ellenfeled:&quot;, szörny[&quot;név&quot;])</code></pre></details>
+<details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, init
+init(autoreset=True)
+
+def karakter_letrehozasa():
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;tárgyak&quot;: [], &quot;arany&quot;: 0}
+
+
+def életerősáv(aktuális, maximum):
+    aktuális = max(0, min(aktuális, maximum))
+    teli = aktuális * 10 // maximum
+    return &quot;█&quot; * teli + &quot;░&quot; * (10 - teli)
+
+def karakteradatlap():
+    print(karakter[&quot;név&quot;])
+    print(&quot;Arany:&quot;, karakter[&quot;arany&quot;])
+    print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+    print(&quot;Hátizsák:&quot;, karakter[&quot;tárgyak&quot;])
+
+def gyógyítás():
+    if &quot;Gyógyital&quot; in karakter[&quot;tárgyak&quot;]:
+        karakter[&quot;tárgyak&quot;].remove(&quot;Gyógyital&quot;)
+        karakter[&quot;életerő&quot;] = min(karakter[&quot;max_életerő&quot;], karakter[&quot;életerő&quot;] + 20)
+        print(&quot;Gyógyultál!&quot;)
+        return True
+    print(&quot;Nincs gyógyitalod.&quot;)
+    return False
+
+def ellenfél_létrehozása(név, minimum, maximum):
+    életerő = random.randint(minimum, maximum)
+    return {&quot;név&quot;: név, &quot;életerő&quot;: életerő, &quot;max_életerő&quot;: életerő}
+
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+    if választás == &quot;1&quot;:
+        karakter[&quot;arany&quot;] += 20
+        print(&quot;Kincset találtál!&quot;)
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;Ismeretlen választás.&quot;)
+        döntés_útelágazás()
+
+def harc():
+    név = random.choice([&quot;Ork&quot;, &quot;Troll&quot;, &quot;Farkas&quot;])
+    if név == &quot;Troll&quot;:
+        szörny = ellenfél_létrehozása(név, 60, 80)
+    elif név == &quot;Ork&quot;:
+        szörny = ellenfél_létrehozása(név, 50, 70)
+    else:
+        szörny = ellenfél_létrehozása(név, 30, 50)
+    print(&quot;Ellenfeled:&quot;, szörny[&quot;név&quot;])
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        választás = input(&quot;1. Támadás | 2. Gyógyital | 3. Menekülés: &quot;)
+        if választás == &quot;1&quot;:
+            játékos_támadás = random.randint(5, 15)
+            szörny[&quot;életerő&quot;] -= játékos_támadás
+            print(&quot;Sebzés:&quot;, játékos_támadás)
+            print(életerősáv(szörny[&quot;életerő&quot;], szörny[&quot;max_életerő&quot;]))
+        elif választás == &quot;2&quot;:
+            if not gyógyítás():
+                continue
+        elif választás == &quot;3&quot;:
+            print(&quot;Elmenekültél!&quot;)
+            return
+        else:
+            print(&quot;Válassz 1, 2 vagy 3 közül!&quot;)
+            continue
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;🎉 Győztél!&quot;)
+            return
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;💥 {szörny[&#x27;név&#x27;]} {szörny_támadás} sebzést okozott.&quot;)
+        print(&quot;Életerőd:&quot;, karakter[&quot;életerő&quot;])
+        print(életerősáv(karakter[&quot;életerő&quot;], karakter[&quot;max_életerő&quot;]))
+        time.sleep(1)
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(&quot;Elbuktál!&quot;)
+            return
+
+karakter = karakter_letrehozasa()
+karakter[&quot;max_életerő&quot;] = karakter[&quot;életerő&quot;]
+karakter[&quot;tárgyak&quot;].append(&quot;Gyógyital&quot;)
+karakteradatlap()
+print(f&quot;{karakter[&#x27;név&#x27;]}, a kalandod elkezdődik!&quot;)
+döntés_útelágazás()</code></pre></details>
+<h2>Korábbi eredeti játék (feltöltött jatek.py)</h2><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Eredeti, változatlan kód</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">import random
+import time
+from colorama import Fore, Style
+
+# Karakter létrehozása
+def karakter_letrehozasa():
+    print(Fore.WHITE + &quot;Üdvözöllek a kalandjátékban!&quot;)
+    név = input(&quot;Add meg a karaktered nevét: &quot;)
+    életerő = random.randint(50, 51)
+    arany = 0
+    karakter = {
+        &quot;név&quot;: név,
+        &quot;életerő&quot;: életerő,
+        &quot;tárgyak&quot;: [],
+        &quot;arany&quot;: arany
+    }
+    print(f&quot;\n{név}, a kalandod elkezdődik! Kezdő életerőd: {életerő}\n&quot;)
+    return karakter
+
+# Döntési rendszer
+def döntés_útelágazás():
+    print(&quot;1. Balra mész.&quot;)
+    print(&quot;2. Jobbra mész.&quot;)
+    választás = input(&quot;Mit választasz? (1/2): &quot;)
+
+    if választás == &quot;1&quot;:
+        print(&quot;\n 🏆 Egy kincsesládát találsz! Kapsz 20 aranyat.&quot;)
+        karakter[&quot;arany&quot;] += 20
+    elif választás == &quot;2&quot;:
+        harc()
+    else:
+        print(&quot;\n 🧐 Nem értem, mit választottál. Állj meg, és gondold át újra.&quot;)
+        döntés_útelágazás()
+        
+def harc():
+    szörny = {&quot;név&quot;: &quot;Ork&quot;, &quot;életerő&quot;: random.randint(50, 70)}
+    print(Fore.RED + f&quot;\nEgy {szörny[&#x27;név&#x27;]} 🧟 támad rád! Életereje: {szörny[&#x27;életerő&#x27;]}&quot;)
+    
+    while szörny[&quot;életerő&quot;] &gt; 0 and karakter[&quot;életerő&quot;] &gt; 0:
+        # Játékos támad
+        játékos_támadás = random.randint(5, 15)
+        szörny[&quot;életerő&quot;] -= játékos_támadás
+        print(Fore.GREEN + f&quot;🛡️ Támadás! {játékos_támadás} sebzést okoztál. &quot; + Fore.RED + f&quot;A szörny életereje: {szörny[&#x27;életerő&#x27;]}&quot;)
+        time.sleep(1)
+
+        if szörny[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.CYAN + &quot;\n 🎉 Legyőzted a szörnyet!&quot;)
+            return  # Kilépünk a harcból
+        
+        # Szörny támad
+        szörny_támadás = random.randint(5, 10)
+        karakter[&quot;életerő&quot;] -= szörny_támadás
+        print(Fore.RED + f&quot;A szörny {szörny_támadás} 🧟💥 sebzést okozott.&quot; + Fore.GREEN + f&quot;A te életerőd: {karakter[&#x27;életerő&#x27;]}&quot;)
+        time.sleep(1)
+
+        if karakter[&quot;életerő&quot;] &lt;= 0:
+            print(Fore.RED + &quot;\n💀 Elbuktál a harcban...&quot;)
+            exit()  # Kilépünk a játékból
+        
+
+
+# Főprogram
+karakter = karakter_letrehozasa()
+döntés_útelágazás()
+
+
+
+        
+</code></pre></details></div>
