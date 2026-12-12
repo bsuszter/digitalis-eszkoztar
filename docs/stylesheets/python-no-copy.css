@@ -1,2 +1,4 @@
-html.python-no-copy .md-content pre { user-select: none; -webkit-user-select: none; }
+html.python-no-copy .md-content pre:not(.py-copyable) { user-select: none; -webkit-user-select: none; }
 html.python-no-copy .md-content .md-clipboard { display: none !important; }
+
+html.python-no-copy .md-content pre.py-copyable {user-select:text;-webkit-user-select:text;}

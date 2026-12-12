@@ -1,7 +1,7 @@
 <div style="max-width:980px;margin:auto;font:17px/1.6 Arial,sans-serif;color:#263746">
-<div style="background:#172c40;color:white;padding:24px;border-radius:16px"><small style="color:#ffdc70">TANÁRI SEGÉDANYAG · 0–10. LECKE</small><h2 style="color:white">Python – Kalandra fel! | Kódgyűjtemény</h2><p>A leckék kódrészletei és összeállított teljes programjai. A kód kijelölhető és másolható.</p></div>
+<div style="background:#172c40;color:white;padding:24px;border-radius:16px"><small style="color:#ffdc70">TANÁRI SEGÉDANYAG · 0–12. LECKE</small><h2 style="color:white">Python – Kalandra fel! | Kódgyűjtemény</h2><p>A leckék kódrészletei és összeállított teljes programjai. A kód kijelölhető és másolható.</p></div>
 <p style="background:#fff7e8;padding:14px;border-radius:10px">Csak tanári használatra. A részletek a repós leckékből származnak; a teljes programok azok alapján összeállított referenciaváltozatok. A 6. leckétől Colorama szükséges. A teljes változatok szintaktikai ellenőrzésen átmentek, teljes futtatási teszt nem történt.</p>
-<p><a href="#l0">0. lecke</a> · <a href="#l1">1. lecke</a> · <a href="#l2">2. lecke</a> · <a href="#l3">3. lecke</a> · <a href="#l4">4. lecke</a> · <a href="#l5">5. lecke</a> · <a href="#l6">6. lecke</a> · <a href="#l7">7. lecke</a> · <a href="#l8">8. lecke</a> · <a href="#l9">9. lecke</a> · <a href="#l10">10. lecke</a></p>
+<p><a href="#l0">0. lecke</a> · <a href="#l1">1. lecke</a> · <a href="#l2">2. lecke</a> · <a href="#l3">3. lecke</a> · <a href="#l4">4. lecke</a> · <a href="#l5">5. lecke</a> · <a href="#l6">6. lecke</a> · <a href="#l7">7. lecke</a> · <a href="#l8">8. lecke</a> · <a href="#l9">9. lecke</a> · <a href="#l10">10. lecke</a> · <a href="#l11">11. lecke</a> · <a href="#l12">12. lecke</a></p>
 <h2 id="l0" style="background:#eaf3fb;border-left:5px solid #3777a0;padding:14px;border-radius:10px;color:#245779">0. Python és Visual Studio Code</h2>
 <details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Kódrészlet</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(&quot;Kalandra fel!&quot;)</code></pre></details>
 <details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="cursor:pointer;font-weight:bold;color:#245779">Teljes program a lecke végén – tanári referencia</summary><pre style="background:#172c40;color:#f5f9ff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:15px/1.6 Consolas,monospace;user-select:text"><code style="color:inherit;background:transparent">print(&quot;Kalandra fel!&quot;)</code></pre></details>
@@ -627,4 +627,215 @@ döntés_útelágazás()
 
 
         
-</code></pre></details></div>
+</code></pre></details><h2 id="l11">11. Rend a programban</h2><p>Négy fájl egy mappában. A jatek.py indítandó.</p><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">jatek.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">from colorama import init
+from karakter import karakter_letrehozasa
+from harc import harc
+
+def döntés_útelágazás(karakter):
+    while True:
+        print("1. Balra mész.\n2. Jobbra mész.")
+        választás = input("Mit választasz? ")
+        if választás == "1":
+            karakter["arany"] += 20
+            print("Kincset találtál! Arany: 20")
+            return
+        elif választás == "2":
+            harc(karakter)
+            return
+        print("Ismeretlen választás.")
+
+if __name__ == "__main__":
+    init(autoreset=True)
+    karakter = karakter_letrehozasa()
+    döntés_útelágazás(karakter)
+    input("\nEnter a kilépéshez...")</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">karakter.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input("Add meg a karaktered nevét: ")
+    hp = random.randint(50, 51)
+    return {"név": név, "életerő": hp, "max_életerő": hp,
+            "tárgyak": ["Gyógyital"], "arany": 0}
+
+def gyógyítás(karakter):
+    if "Gyógyital" not in karakter["tárgyak"]:
+        return "Nincs gyógyitalod.", False
+    régi = karakter["életerő"]
+    karakter["életerő"] = min(karakter["max_életerő"], régi + 20)
+    karakter["tárgyak"].remove("Gyógyital")
+    return f"Gyógyultál: +{karakter['életerő'] - régi} HP.", True</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">harc.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import random
+from colorama import Fore
+from karakter import gyógyítás
+from felulet import harci_felület
+
+def ellenfél_létrehozása(név, minimum, maximum):
+    hp = random.randint(minimum, maximum)
+    return {"név": név, "életerő": hp, "max_életerő": hp}
+
+def harc(karakter):
+    név = random.choice(["Ork", "Troll", "Farkas"])
+    if név == "Troll":
+        szörny = ellenfél_létrehozása(név, 60, 80)
+    elif név == "Ork":
+        szörny = ellenfél_létrehozása(név, 50, 70)
+    else:
+        szörny = ellenfél_létrehozása(név, 30, 50)
+    forduló = 1
+    események = [f"{név} állja el az utadat."]
+    while True:
+        harci_felület(karakter, szörny, forduló, események)
+        print("1. Támadás | 2. Gyógyital | 3. Menekülés")
+        választás = input("Mit teszel? ")
+        if választás == "1":
+            sebzés = random.randint(5, 15)
+            szörny["életerő"] = max(0, szörny["életerő"] - sebzés)
+            események = [Fore.GREEN + f"{sebzés} sebzést okoztál."]
+        elif választás == "2":
+            üzenet, siker = gyógyítás(karakter)
+            események = [üzenet]
+            if not siker:
+                continue
+        elif választás == "3":
+            harci_felület(karakter, szörny, forduló, ["Elmenekültél!"])
+            return
+        else:
+            események = ["Válassz 1, 2 vagy 3 közül!"]
+            continue
+        if szörny["életerő"] == 0:
+            események.append("Győztél!")
+            harci_felület(karakter, szörny, forduló, események)
+            return
+        sebzés = random.randint(5, 10)
+        karakter["életerő"] = max(0, karakter["életerő"] - sebzés)
+        események.append(Fore.RED + f"{név} {sebzés} sebzést okozott.")
+        if karakter["életerő"] == 0:
+            események.append("Elbuktál!")
+            harci_felület(karakter, szörny, forduló, események)
+            return
+        forduló += 1</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">felulet.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">def harci_felület(karakter, szörny, forduló, események):
+    print(f"--- {forduló}. forduló ---")
+    for szereplő in [karakter, szörny]:
+        print(f"{szereplő['név']}: {szereplő['életerő']}/{szereplő['max_életerő']} HP")
+    for esemény in események:
+        print(esemény)</code></pre></details><h2 id="l12">12. Megújul a harci felület</h2><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">jatek.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">from colorama import init
+from karakter import karakter_letrehozasa
+from harc import harc
+
+def döntés_útelágazás(karakter):
+    while True:
+        print("1. Balra mész.\n2. Jobbra mész.")
+        választás = input("Mit választasz? ")
+        if választás == "1":
+            karakter["arany"] += 20
+            print("Kincset találtál! Arany: 20")
+            return
+        elif választás == "2":
+            harc(karakter)
+            return
+        print("Ismeretlen választás.")
+
+if __name__ == "__main__":
+    init(autoreset=True)
+    karakter = karakter_letrehozasa()
+    döntés_útelágazás(karakter)
+    input("\nEnter a kilépéshez...")</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">karakter.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import random
+
+def karakter_letrehozasa():
+    név = input("Add meg a karaktered nevét: ")
+    hp = random.randint(50, 51)
+    return {"név": név, "életerő": hp, "max_életerő": hp,
+            "tárgyak": ["Gyógyital"], "arany": 0}
+
+def gyógyítás(karakter):
+    if "Gyógyital" not in karakter["tárgyak"]:
+        return "Nincs gyógyitalod.", False
+    régi = karakter["életerő"]
+    karakter["életerő"] = min(karakter["max_életerő"], régi + 20)
+    karakter["tárgyak"].remove("Gyógyital")
+    return f"Gyógyultál: +{karakter['életerő'] - régi} HP.", True</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">harc.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import random
+from colorama import Fore
+from karakter import gyógyítás
+from felulet import harci_felület
+
+def ellenfél_létrehozása(név, minimum, maximum):
+    hp = random.randint(minimum, maximum)
+    return {"név": név, "életerő": hp, "max_életerő": hp}
+
+def harc(karakter):
+    név = random.choice(["Ork", "Troll", "Farkas"])
+    if név == "Troll":
+        szörny = ellenfél_létrehozása(név, 60, 80)
+    elif név == "Ork":
+        szörny = ellenfél_létrehozása(név, 50, 70)
+    else:
+        szörny = ellenfél_létrehozása(név, 30, 50)
+    forduló = 1
+    események = [f"{név} állja el az utadat."]
+    while True:
+        harci_felület(karakter, szörny, forduló, események)
+        print("1. Támadás | 2. Gyógyital | 3. Menekülés")
+        választás = input("Mit teszel? ")
+        if választás == "1":
+            sebzés = random.randint(5, 15)
+            szörny["életerő"] = max(0, szörny["életerő"] - sebzés)
+            események = [Fore.GREEN + f"{sebzés} sebzést okoztál."]
+        elif választás == "2":
+            üzenet, siker = gyógyítás(karakter)
+            események = [üzenet]
+            if not siker:
+                continue
+        elif választás == "3":
+            harci_felület(karakter, szörny, forduló, ["Elmenekültél!"])
+            return
+        else:
+            események = ["Válassz 1, 2 vagy 3 közül!"]
+            continue
+        if szörny["életerő"] == 0:
+            események.append("Győztél!")
+            harci_felület(karakter, szörny, forduló, események)
+            return
+        sebzés = random.randint(5, 10)
+        karakter["életerő"] = max(0, karakter["életerő"] - sebzés)
+        események.append(Fore.RED + f"{név} {sebzés} sebzést okozott.")
+        if karakter["életerő"] == 0:
+            események.append("Elbuktál!")
+            harci_felület(karakter, szörny, forduló, események)
+            return
+        forduló += 1</code></pre></details><details style="border:1px solid #b9cfdd;border-radius:10px;padding:12px;margin:12px 0"><summary style="font-weight:bold;color:#245779">felulet.py</summary><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import os
+import shutil
+from colorama import Fore, Style
+
+def életerősáv(aktuális, maximum, szín):
+    teli = max(0, min(aktuális, maximum)) * 20 // maximum
+    return szín + "█" * teli + Fore.LIGHTBLACK_EX + "─" * (20 - teli) + Style.RESET_ALL
+
+def állapot(szereplő, szín):
+    hp = szereplő["életerő"]
+    maximum = szereplő["max_életerő"]
+    név = szereplő["név"][:30]
+    return [név, f"{hp}/{maximum} HP", életerősáv(hp, maximum, szín)]
+
+def harci_felület(karakter, szörny, forduló, események):
+    os.system("cls" if os.name == "nt" else "clear")
+    szélesség = shutil.get_terminal_size((80, 24)).columns
+    vonal = "-" * min(szélesség - 1, 75)
+    print(Fore.YELLOW + vonal)
+    print(Fore.YELLOW + f"KALANDRA FEL! | {forduló}. forduló")
+    print(vonal)
+    hős = állapot(karakter, Fore.GREEN)
+    ellenfél = állapot(szörny, Fore.RED)
+    if szélesség &gt;= 76:
+        print(Fore.GREEN + "HŐS".ljust(34) + Fore.YELLOW + " VS  " + Fore.RED + "ELLENFÉL")
+        print(Fore.GREEN + hős[0].ljust(39) + Fore.RED + ellenfél[0])
+        print(hős[1].ljust(39) + ellenfél[1])
+        print(hős[2] + " " * 19 + ellenfél[2])
+    else:
+        for cím, adat in [("HŐS", hős), ("ELLENFÉL", ellenfél)]:
+            print(cím + ": " + adat[0])
+            print(adat[1])
+            print(adat[2])
+    print(f"Arany: {karakter['arany']} | Gyógyital: {karakter['tárgyak'].count('Gyógyital')}")
+    print(vonal)
+    print("ESEMÉNYEK")
+    for esemény in események:
+        print(esemény)
+    print(vonal)</code></pre></details></div>

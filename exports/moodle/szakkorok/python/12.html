@@ -1,0 +1,39 @@
+<div style="max-width:960px;margin:auto;font:18px/1.7 Arial,sans-serif;color:#263746"><div style="background:#172c40;color:white;padding:24px;border-radius:16px"><small style="color:#ffdc70">KALANDRA FEL! · 12. KÜLDETÉS</small><h1 style="color:white">Megújul a harci felület</h1><p>Életerősáv · terminál · események</p><div style="background:#101d2c;padding:16px;border-radius:10px;font-family:monospace">KALANDRA FEL! | 2. forduló<br>HŐS　　VS　　ELLENFÉL<br>35/50 HP　　　42/60 HP<br>██████────　██████────</div></div><p>Ugyanaz a játék, új külső. A három játéklogikai fájl változatlan marad.</p><h2 style="background:#eaf3fb;color:#245779;border-left:5px solid #3777a0;padding:14px;border-radius:10px">1. A modul előnye</h2><p>A felület ugyanazt a négy paramétert kapja, mint eddig. Nem kell a harc szabályait módosítani.</p><h2 style="background:#eaf3fb;color:#245779;border-left:5px solid #3777a0;padding:14px;border-radius:10px">2. 🔵 Építsd be!</h2><p>Cseréld le a felulet.py teljes tartalmát. Az os és shutil beépített modulok, nem kell telepíteni őket. A Colorama már szükséges volt korábban.</p><pre class="py-copyable" style="background:#172c40;color:#fff;padding:16px;border-radius:10px;overflow-x:auto;white-space:pre;font:16px/1.6 Consolas,monospace;user-select:text;-webkit-user-select:text"><code style="color:inherit;background:transparent">import os
+import shutil
+from colorama import Fore, Style
+
+def életerősáv(aktuális, maximum, szín):
+    teli = max(0, min(aktuális, maximum)) * 20 // maximum
+    return szín + "█" * teli + Fore.LIGHTBLACK_EX + "─" * (20 - teli) + Style.RESET_ALL
+
+def állapot(szereplő, szín):
+    hp = szereplő["életerő"]
+    maximum = szereplő["max_életerő"]
+    név = szereplő["név"][:30]
+    return [név, f"{hp}/{maximum} HP", életerősáv(hp, maximum, szín)]
+
+def harci_felület(karakter, szörny, forduló, események):
+    os.system("cls" if os.name == "nt" else "clear")
+    szélesség = shutil.get_terminal_size((80, 24)).columns
+    vonal = "-" * min(szélesség - 1, 75)
+    print(Fore.YELLOW + vonal)
+    print(Fore.YELLOW + f"KALANDRA FEL! | {forduló}. forduló")
+    print(vonal)
+    hős = állapot(karakter, Fore.GREEN)
+    ellenfél = állapot(szörny, Fore.RED)
+    if szélesség &gt;= 76:
+        print(Fore.GREEN + "HŐS".ljust(34) + Fore.YELLOW + " VS  " + Fore.RED + "ELLENFÉL")
+        print(Fore.GREEN + hős[0].ljust(39) + Fore.RED + ellenfél[0])
+        print(hős[1].ljust(39) + ellenfél[1])
+        print(hős[2] + " " * 19 + ellenfél[2])
+    else:
+        for cím, adat in [("HŐS", hős), ("ELLENFÉL", ellenfél)]:
+            print(cím + ": " + adat[0])
+            print(adat[1])
+            print(adat[2])
+    print(f"Arany: {karakter['arany']} | Gyógyital: {karakter['tárgyak'].count('Gyógyital')}")
+    print(vonal)
+    print("ESEMÉNYEK")
+    for esemény in események:
+        print(esemény)
+    print(vonal)</code></pre><h2 style="background:#eaf3fb;color:#245779;border-left:5px solid #3777a0;padding:14px;border-radius:10px">3. 🟢 Értsd meg!</h2><p>A // egész osztás. Ha 50 HP-ból 25 marad, hány telt karakter lesz a húszból? A ljust szóközökkel egészíti ki a szöveget.</p><h2 style="background:#eaf3fb;color:#245779;border-left:5px solid #3777a0;padding:14px;border-radius:10px">4. 🟠 Alakítsd át!</h2><p>Változtasd meg a HŐS feliratot és a sáv színét. Ha 15 karakteres sávot akarsz, mindkét 20-as értéket módosítsd, a 19 szóközt pedig 24-re.</p><h2 style="background:#eaf3fb;color:#245779;border-left:5px solid #3777a0;padding:14px;border-radius:10px">5. 🧪 Teszteld!</h2><p>Széles terminálban egymás mellett, 76 oszlop alatt egymás alatt látszanak a szereplők. Ellenőrizd a neveket, HP-t, ital fogyását, fordulószámot és a végállapotokat. Hibás választás ne növelje a fordulót.</p><div style="background:#fff7e8;padding:16px;border-radius:10px"><strong>Extra kihívás</strong><p>Jelenítsd meg a hős és az ellenfél sebzési tartományát is!</p></div></div>

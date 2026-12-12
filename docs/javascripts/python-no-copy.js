@@ -1,5 +1,5 @@
 (() => {
-  const selector = '.md-content pre';
+  const selector = '.md-content pre:not(.py-copyable)';
   const active = () => /\/tananyagok\/szakkorok\/python(?:\/|\.html|$)/.test(location.pathname);
   function refresh() {
     document.documentElement.classList.toggle('python-no-copy', active());
