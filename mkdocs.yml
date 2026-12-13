@@ -188,6 +188,9 @@ nav:
               - 10. Változatos ellenfelek: tananyagok/szakkorok/python/10.md
               - 11. Rend a programban: tananyagok/szakkorok/python/11.md
               - 12. Megújul a harci felület: tananyagok/szakkorok/python/12.md
+          - MakeCode Arcade – Játékfejlesztés:
+              - Áttekintés: tananyagok/szakkorok/makecode-arcade/index.md
+              - 0–1. Játéképítés nulláról: tananyagok/szakkorok/makecode-arcade/01.md
   - Digitális eszköztár:
       - Áttekintés: eszkoztar/index.md
       - Python és VS Code:
