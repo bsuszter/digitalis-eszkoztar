@@ -191,6 +191,11 @@ nav:
           - MakeCode Arcade – Játékfejlesztés:
               - Áttekintés: tananyagok/szakkorok/makecode-arcade/index.md
               - 0–1. Játéképítés nulláról: tananyagok/szakkorok/makecode-arcade/01.md
+              - 2. Gyűjts pontokat!: tananyagok/szakkorok/makecode-arcade/02.md
+              - 2.5. Mentsd el a játékodat!: tananyagok/szakkorok/makecode-arcade/025.md
+              - 3. Verseny az idővel: tananyagok/szakkorok/makecode-arcade/03.md
+              - 4. Menekülj az ellenség elől!: tananyagok/szakkorok/makecode-arcade/04.md
+              - 5. Három életed van!: tananyagok/szakkorok/makecode-arcade/05.md
   - Digitális eszköztár:
       - Áttekintés: eszkoztar/index.md
       - Python és VS Code:

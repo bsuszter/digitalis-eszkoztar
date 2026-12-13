@@ -1,13 +1,27 @@
 # 🎮 MakeCode Arcade – Játékfejlesztés
 
-Építs saját játékot lépésről lépésre, blokkokkal! Nem kell előzetes programozási tudás.
+Építs saját játékot blokkokkal, lépésről lépésre! A leckék egymásra épülnek. A segítségeket csak akkor nyisd ki, ha elakadsz.
 
-[MakeCode Arcade megnyitása](https://arcade.makecode.com/){ target="_blank" rel="noopener noreferrer" }
+## [0–1. Játéképítés nulláról](01.md)
 
-## Leckék
+Készíts egy figurát, amelyet a nyílbillentyűkkel irányíthatsz. (15–20 perc)
 
-- [0–1. Játéképítés nulláról](01.md)
+## [2. Gyűjts pontokat!](02.md)
 
-A következő leckékben pontokat gyűjtünk, időzítőt és üldöző ellenséget készítünk.
+Készíts gyűjthető ételt, és kapj pontot, amikor elkapod! (20–25 perc)
 
-A segítségdobozokat csak akkor nyisd ki, ha elakadsz. Minden lépés után próbáld ki a játékodat!
+## [2.5. Mentsd el a játékodat!](025.md)
+
+Őrizd meg a munkádat, hogy másik gépen is folytathasd. (5–10 perc)
+
+## [3. Verseny az idővel](03.md)
+
+Gyűjts minél több pontot 30 másodperc alatt! (10–15 perc)
+
+## [4. Menekülj az ellenség elől!](04.md)
+
+Készíts egy ellenséget, amely követi a játékost. (15–20 perc)
+
+## [5. Három életed van!](05.md)
+
+Három élettel indulj, ütközéskor egyet veszíts, és kapj újabb esélyt! (15–20 perc)
