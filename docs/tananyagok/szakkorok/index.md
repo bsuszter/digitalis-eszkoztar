@@ -13,3 +13,9 @@ Egy búvár úszását programozzuk: megjelenik, úszás közben növekszik, maj
 Készíts saját kalandjátékot, és tanulj meg Pythonban programozni!
 
 [**Nyisd meg a Python-tanfolyamot →**](python/index.md)
+
+## 🎮 MakeCode Arcade – Játékfejlesztés
+
+Építs saját játékot blokkokkal, lépésről lépésre!
+
+[**Nyisd meg a MakeCode Arcade tanfolyamot →**](makecode-arcade/index.md)
