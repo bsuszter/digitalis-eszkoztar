@@ -73,3 +73,8 @@ A jelölések csak ezen az oldalon látszanak, bezárás után nem mentődnek el
 
 <p>A vázlatot őrizd meg a következő leckéhez; a beadást és pontozást a tanár a Moodle-ban adja meg.</p>
 
+
+
+## Következő lecke
+
+[2. A kérdőíved életre kel](02-kerdoiv-keszitese.md)
