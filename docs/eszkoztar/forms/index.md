@@ -94,4 +94,16 @@ A Válaszok gyűjtése gombnál állítsd be, kik válaszolhatnak. Iskolai adatg
 
 <figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-11-link.png"><img src="../../images/forms/forms-11-link.png" alt="A kitöltési hivatkozás másolása" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption style="text-align:center;margin-top:8px;font-weight:bold">A kitöltési hivatkozás másolása</figcaption></figure>
 
+<h2 id="valaszok">A válaszok számának ellenőrzése</h2>
+
+A Forms kezdőoldalán keresd meg a saját kérdőívedet, és nézd meg a beérkezett válaszok számát.
+
+<figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-12-valaszok-szama.png"><img src="../../images/forms/forms-12-valaszok-szama.png" alt="A beérkezett válaszok száma" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption style="text-align:center;margin-top:8px;font-weight:bold">A beérkezett válaszok száma</figcaption></figure>
+
+<h2 id="lezaras">Az adatgyűjtés lezárása</h2>
+
+A Beállítások felületen kapcsold ki a Válaszok elfogadása lehetőséget a tanár jelzésére. A korábbi válaszokat ne töröld.
+
+<figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-13-gyujtes-lezarasa.png"><img src="../../images/forms/forms-13-gyujtes-lezarasa.png" alt="A válaszok fogadásának leállítása" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption style="text-align:center;margin-top:8px;font-weight:bold">A válaszok fogadásának leállítása</figcaption></figure>
+
 A kezelőfelület fióktól és verziótól függően eltérhet.
