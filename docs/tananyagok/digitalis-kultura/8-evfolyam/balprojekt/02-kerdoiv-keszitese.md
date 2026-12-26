@@ -19,3 +19,8 @@
 <div class="check-panel"><label><input type="checkbox"><span>Saját iskolai fiókomban dolgoztam.</span></label><label><input type="checkbox"><span>Van cím és bevezető.</span></label><label><input type="checkbox"><span>Mind a hat kötelező kérdés és legalább két saját kérdés szerepel.</span></label><label><input type="checkbox"><span>A választípusok és számtartományok megfelelőek.</span></label><label><input type="checkbox"><span>Az előnézetben ellenőriztem a kérdőívet.</span></label><label><input type="checkbox"><span>A kitöltési hivatkozást előkészítettem, de még nem küldtem szét.</span></label></div>
 
 A kitöltési hivatkozást őrizd meg. A beadás módját a tanár adja meg a Moodle-ban.
+
+
+## Következő lecke
+
+[3. Indul az adatgyűjtés!](03-adatgyujtes.md)
