@@ -1,5 +1,45 @@
-<div style="max-width:1050px;margin:0 auto;font-family:Arial,Helvetica,sans-serif;color:#263746;line-height:1.55">
-<div style="padding:24px;border:1px solid #d6e8ee;border-radius:20px;background:linear-gradient(135deg,#f3ffff,#eef9f1);box-shadow:0 6px 18px rgba(25,67,89,.08)"><div style="display:inline-block;padding:6px 12px;border-radius:999px;background:#08747d;color:#fff;font-size:13px;font-weight:bold">BÁLSZERVEZŐK · 0. LECKE</div><h2 style="margin:10px 0 6px;color:#153452;font-size:30px;line-height:1.2">A kihívás – szervezzünk bált!</h2><p style="margin:0;font-size:17px">Bálszervezők – az ötlettől a megvalósításig</p></div><div style="margin:18px 0;padding:16px 20px;border:1px solid #ddd3ee;border-radius:16px;background:#fbf8ff"><h3 style="margin:0 0 10px;color:#70449f;font-size:21px">A küldetésed</h3><p style="margin:8px 0">Képzeld el, hogy az iskola idei báljának egyik szervezője vagy! Olyan rendezvényt kell megtervezned, amelyre szívesen eljönnek a diákok, amelynek a bevétele fedezi a kiadásokat, és amely akár egy jó ügy támogatására is lehetőséget ad.</p><p style="margin:8px 0">Nem kell rögtön mindenben döntened. Először kideríted, mit szeretnének a többiek, azután számolsz, tervezel és alkotsz.</p></div><div style="margin:18px 0;padding:16px 20px;border:1px solid #cfe2d6;border-radius:16px;background:#f3f9f5"><h3 style="margin:0 0 10px;color:#3f7355;font-size:21px">Miről dönthetünk?</h3><ul style="padding-left:22px;margin:8px 0"><li style="margin:5px 0"><strong>Tematika:</strong> milyen hangulatú legyen a bál? Milyen díszlet és öltözék illene hozzá?</li><li style="margin:5px 0"><strong>Belépő:</strong> mennyi legyen az elővételes és a helyszíni jegy ára?</li><li style="margin:5px 0"><strong>Tombola:</strong> mennyi legyen egy jegy ára, milyen nyeremények legyenek?</li><li style="margin:5px 0"><strong>Büfé:</strong> mi legyen a kínálatban? Ingyenes vagy fizetős legyen?</li><li style="margin:5px 0"><strong>Költségvetés:</strong> milyen bevételekkel és kiadásokkal számolunk?</li><li style="margin:5px 0"><strong>Jótékonyság:</strong> milyen ügyet támogathatnánk a rendezvény után?</li></ul></div><div style="margin:18px 0;padding:16px 20px;border:1px solid #efd9ac;border-radius:16px;background:#fffbf1"><h3 style="margin:0 0 10px;color:#8a631f;font-size:21px">Kiindulási példa</h3><p style="margin:8px 0">Egy korábbi iskolai bál elővételes belépője 2000 Ft, helyszíni belépője 2500 Ft, tombolajegye 300 Ft volt. A büfében ingyenes popcorn és szörp várta a résztvevőket, a bevételből pedig állatmenhelyet támogattak.</p><p style="margin:8px 0">Ezek múltbeli példák, nem az idei bál már eldöntött árai vagy feltételei. Az iskolai bálra csak az iskola diákjai jöhetnek.</p></div><div style="margin:18px 0;padding:16px 20px;border:1px solid #b7e2e5;border-radius:16px;background:#f1fcfd"><h3 style="margin:0 0 10px;color:#08747d;font-size:21px">Hogyan fogsz haladni?</h3><ol style="padding-left:22px"><li><strong>Piackutatás:</strong> önálló kérdőív, majd közös iskolai adatgyűjtés.</li><li><strong>Excel:</strong> adatok tisztítása, függvények, diagramok és saját költségvetési terv.</li><li><strong>Grafikai tervezés:</strong> a kiválasztott témához illő plakát, belépőjegy, tombolajegy és büféfelirat.</li><li><strong>Bemutatás:</strong> indokold a döntéseidet; a használható ötletek a közös bálterv részévé válhatnak.</li></ol><p style="margin:8px 0">A saját terveiden egyénileg dolgozol, a közös döntésekben együtt vesztek részt. A valódi rendezvényről az iskola szervezői döntenek.</p></div><div style="margin:18px 0;padding:16px 20px;border:1px solid #cfe2d6;border-radius:16px;background:#f3f9f5"><h3 style="margin:0 0 10px;color:#3f7355;font-size:21px">Gondold végig!</h3><ul style="padding-left:22px;margin:8px 0"><li style="margin:5px 0">Milyen témájú bálra mennél el szívesen?</li><li style="margin:5px 0">Milyen kiadásokra kellene felkészülnie egy rendezvényszervezőnek?</li><li style="margin:5px 0">Mit kellene megtudnunk a diákoktól ahhoz, hogy ne csak találgassunk?</li></ul><p style="margin:8px 0">Most még nem kell programot megnyitnod. Jegyezz fel néhány ötletet, és lépj tovább a kérdőívtervezéshez.</p></div>
+<div class="project-hero">
+  <div>
+    <span class="project-kicker">BÁLSZERVEZŐK · 0. LECKE</span>
+    <h2>🎟️ A kihívás – szervezzünk bált!</h2>
+    <p>Bálszervezők – az ötlettől a megvalósításig</p>
+  </div>
+  <div class="project-hero__icon">🎟️</div>
+</div>
+
+<div class="project-meta">
+  <span>🧭 Projektbevezetés</span>
+  <span>👤 Egyéni munka</span>
+</div>
+
+<div class="project-highlight project-highlight--blue">
+  <h2>🎯 A küldetésed</h2>
+  <p>Képzeld el, hogy az iskola idei báljának egyik szervezője vagy! Olyan rendezvényt kell megtervezned, amelyre szívesen eljönnek a diákok, amelynek a bevétele fedezi a kiadásokat, és amely akár egy jó ügy támogatására is lehetőséget ad.</p>
+  <p>Nem kell rögtön mindenben döntened. Először kideríted, mit szeretnének a többiek, azután számolsz, tervezel és alkotsz.</p>
+  <div class="project-flow">ÖTLET → KÉRDŐÍV → EXCEL → GRAFIKA → BÁL</div>
+</div>
+
+<div class="project-panel project-panel--green">
+  <h2>💡 Miről dönthetünk?</h2>
+  <ul><li><strong>Tematika:</strong> milyen hangulatú legyen a bál? Milyen díszlet és öltözék illene hozzá?</li><li><strong>Belépő:</strong> mennyi legyen az elővételes és a helyszíni jegy ára?</li><li><strong>Tombola:</strong> mennyi legyen egy jegy ára, milyen nyeremények legyenek?</li><li><strong>Büfé:</strong> mi legyen a kínálatban? Ingyenes vagy fizetős legyen?</li><li><strong>Költségvetés:</strong> milyen bevételekkel és kiadásokkal számolunk?</li><li><strong>Jótékonyság:</strong> milyen ügyet támogathatnánk a rendezvény után?</li></ul>
+</div>
+
+<div class="project-panel project-panel--gold">
+  <h2>🧠 Kiindulási példa</h2>
+  <p>Egy korábbi iskolai bál elővételes belépője 2000 Ft, helyszíni belépője 2500 Ft, tombolajegye 300 Ft volt. A büfében ingyenes popcorn és szörp várta a résztvevőket, a bevételből pedig állatmenhelyet támogattak.</p>
+  <p>Ezek múltbeli példák, nem az idei bál már eldöntött árai vagy feltételei. Az iskolai bálra csak az iskola diákjai jöhetnek.</p>
+</div>
+
+<div class="project-panel">
+  <h2>🧭 Hogyan fogsz haladni?</h2>
+  <ol><li><strong>Piackutatás:</strong> önálló kérdőív, majd közös iskolai adatgyűjtés.</li><li><strong>Excel:</strong> adatok tisztítása, függvények, diagramok és saját költségvetési terv.</li><li><strong>Grafikai tervezés:</strong> a kiválasztott témához illő plakát, belépőjegy, tombolajegy és büféfelirat.</li><li><strong>Bemutatás:</strong> indokold a döntéseidet; a használható ötletek a közös bálterv részévé válhatnak.</li></ol>
+  <p>A saját terveiden egyénileg dolgozol, a közös döntésekben együtt vesztek részt. A valódi rendezvényről az iskola szervezői döntenek.</p>
+</div>
+
+<div class="project-panel project-panel--green">
+  <h2>📝 Gondold végig!</h2>
+  <ul><li>Milyen témájú bálra mennél el szívesen?</li><li>Milyen kiadásokra kellene felkészülnie egy rendezvényszervezőnek?</li><li>Mit kellene megtudnunk a diákoktól ahhoz, hogy ne csak találgassunk?</li></ul>
+  <p>Most még nem kell programot megnyitnod. Jegyezz fel néhány ötletet, és lépj tovább a kérdőívtervezéshez.</p>
 </div>
 
 ## Következő lecke
