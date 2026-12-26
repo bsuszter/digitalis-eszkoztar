@@ -155,6 +155,9 @@ nav:
                   - 4. Válaszd ki és próbáld ki!: tananyagok/digitalis-kultura/8-evfolyam/okosterem/04-valaszd-ki-es-probald-ki.md
                   - 5. Építsd meg!: tananyagok/digitalis-kultura/8-evfolyam/okosterem/05-epitsd-meg.md
                   - 6. Teszteltesd és mutasd be!: tananyagok/digitalis-kultura/8-evfolyam/okosterem/06-teszteltesd-es-mutasd-be.md
+              - Bálszervezők:
+                  - 0. A kihívás: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/index.md
+                  - 1. Mit szeretnének a diákok?: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/01-kerdoivtervezes.md
       - Nyelvtan:
           - Áttekintés: tananyagok/nyelvtan/index.md
           - 5. évfolyam: tananyagok/nyelvtan/5-evfolyam/index.md
@@ -284,6 +287,8 @@ nav:
           - Szereplők és rajzolás: eszkoztar/mini-animacios-studio/elemek-rajz.md
           - Felirat készítése: eszkoztar/mini-animacios-studio/feliratok.md
           - Lejátszás és mentés: eszkoztar/mini-animacios-studio/lejatszas-mentes.md
+      - Microsoft Forms:
+          - Kérdőívtervezés: eszkoztar/forms/index.md
       - Word:
           - Áttekintés: eszkoztar/word/index.md
           - Dokumentumkezelés:
