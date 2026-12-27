@@ -47,7 +47,7 @@ Ellenőrizd, hogy a szükséges oszlopok megmaradtak, a fejléc rövid és a sz�
 
 <h2 id="normal-tartomany">Excel-táblázat átalakítása normál tartománnyá</h2>
 
-Az Excel-táblázatok automatikusan bővülhetnek, és oszlopnevekkel is hivatkozhatunk rájuk. A normál tartományban a konkrét cellacímeket látjuk, például <code>D2:D41</code>. Most ezt a hivatkozási módot gyakoroljuk. Kattints a táblázat egy cellájába, válaszd a Táblázattervezés → Átalakítás tartománnyá parancsot, majd erősítsd meg. Ha már normál tartományod van, nem kell semmit tenned. Az adatok nem vesznek el.
+Az Excel-táblázatok automatikusan bővülhetnek, és oszlopnevekkel is hivatkozhatunk rájuk. A normál tartományban a konkrét cellacímeket látjuk, például <code>D2:D41</code>. Most ezt a hivatkozási módot gyakoroljuk. Kattints az adatok egyik cellájába. **Ha nem jelenik meg a Táblázattervezés fül, nincs teendőd: már normál tartományban dolgozol.** Csak ha a fül megjelenik, válaszd a Táblázattervezés → Átalakítás tartománnyá parancsot, majd erősítsd meg. Nem kell a normál tartományt előbb Excel-táblázattá alakítani. Az adatok nem vesznek el.
 
 <h2 id="munkalap">Munkalap létrehozása és átnevezése</h2>
 
@@ -79,4 +79,4 @@ Az oszlop szélességét a fejlécek közötti határvonal húzásával állíth
 
 <figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png" alt="Cellaszegélyek beállítása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Cellaszegélyek beállítása</figcaption></figure>
 
-<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-osszegzes.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-osszegzes.png" alt="Formázott összegző munkalap" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Formázott összegző munkalap</figcaption></figure>
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-kesz-osszefoglalas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-kesz-osszefoglalas.png" alt="Formázott összegző munkalap" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Formázott összegző munkalap</figcaption></figure>
