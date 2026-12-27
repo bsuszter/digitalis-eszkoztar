@@ -107,3 +107,18 @@ A Beállítások felületen kapcsold ki a Válaszok elfogadása lehetőséget a 
 <figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-13-gyujtes-lezarasa.png"><img src="../../images/forms/forms-13-gyujtes-lezarasa.png" alt="A válaszok fogadásának leállítása" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption style="text-align:center;margin-top:8px;font-weight:bold">A válaszok fogadásának leállítása</figcaption></figure>
 
 A kezelőfelület fióktól és verziótól függően eltérhet.
+
+
+<h2 id="eredmenyek">A válaszok megtekintése</h2>
+
+Nyisd meg a saját kérdőívedet, majd válaszd a Válaszok megtekintése lehetőséget. Az áttekintésben láthatod a válaszok számát és az összesített eredményeket.
+
+<figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-14-valaszok-megtekintese.png"><img src="../../images/forms/forms-14-valaszok-megtekintese.png" alt="Válaszok megtekintése" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption>Válaszok megtekintése</figcaption></figure>
+
+<figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-15-valaszok-attekintese.png"><img src="../../images/forms/forms-15-valaszok-attekintese.png" alt="Válaszok áttekintése" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption>Válaszok áttekintése</figcaption></figure>
+
+<h2 id="excel-export">Excel-másolat letöltése</h2>
+
+Az Eredmények megnyitása az Excelben gomb melletti menüben válaszd a Másolat letöltése lehetőséget. Mentsd a fájlt a saját projektmappádba, és nyisd meg az asztali Excelben. Ha a saját, megbízható forrásból letöltött fájl védett nézetben nyílik meg, válaszd a Szerkesztés engedélyezése lehetőséget.
+
+<figure style="margin:18px 0;padding:12px;border:1px solid #d8e5ec;border-radius:12px;background:#f4f9fb"><a href="../../images/forms/forms-16-excel-export.png"><img src="../../images/forms/forms-16-excel-export.png" alt="Excel-másolat letöltése" loading="lazy" style="display:block;max-width:100%;height:auto;margin:auto"></a><figcaption>Excel-másolat letöltése</figcaption></figure>

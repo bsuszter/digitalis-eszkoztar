@@ -17,3 +17,8 @@
 <div class="check-panel"><label><input type="checkbox"><span>A saját kérdőívem kitöltési linkjét közzétettem a Moodle Adatbázisban.</span></label><label><input type="checkbox"><span>A link működik, és nem szerkesztési jogosultságot ad.</span></label><label><input type="checkbox"><span>Kitöltöttem a csoporttársaim elérhető kérdőíveit.</span></label><label><input type="checkbox"><span>Megnéztem a saját válaszaim számát.</span></label><label><input type="checkbox"><span>A tanár jelzésére lezártam az adatgyűjtést.</span></label></div>
 
 A jelölések nem mentődnek el. A következő lecke: Válaszok mentése.
+
+
+## Következő lecke
+
+[4. Válaszok mentése](04-valaszok-mentese.md)
