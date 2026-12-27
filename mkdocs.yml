@@ -161,6 +161,7 @@ nav:
                   - 2. A kérdőíved életre kel: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/02-kerdoiv-keszitese.md
                   - 3. Indul az adatgyűjtés!: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/03-adatgyujtes.md
                   - 4. Válaszok mentése: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/04-valaszok-mentese.md
+                  - 5. Adattisztítás: tananyagok/digitalis-kultura/8-evfolyam/balprojekt/05-adattisztitas.md
       - Nyelvtan:
           - Áttekintés: tananyagok/nyelvtan/index.md
           - 5. évfolyam: tananyagok/nyelvtan/5-evfolyam/index.md
@@ -290,6 +291,8 @@ nav:
           - Szereplők és rajzolás: eszkoztar/mini-animacios-studio/elemek-rajz.md
           - Felirat készítése: eszkoztar/mini-animacios-studio/feliratok.md
           - Lejátszás és mentés: eszkoztar/mini-animacios-studio/lejatszas-mentes.md
+      - Excel:
+          - Adattisztítás: eszkoztar/excel/index.md
       - Microsoft Forms:
           - Kérdőívtervezés és használat: eszkoztar/forms/index.md
       - Word:

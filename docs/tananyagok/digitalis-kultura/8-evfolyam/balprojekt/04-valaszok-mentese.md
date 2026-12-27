@@ -18,4 +18,8 @@
 
 <div class="check-panel"><label><input type="checkbox"><span>Megnéztem a válaszok számát.</span></label><label><input type="checkbox"><span>Letöltöttem a saját Excel-másolatot.</span></label><label><input type="checkbox"><span>Elmentettem balprojekt_nyers.xlsx néven.</span></label><label><input type="checkbox"><span>Megnyitottam az asztali Excelben.</span></label><label><input type="checkbox"><span>Az eredeti adatokat változatlanul megőriztem.</span></label></div>
 
-A jelölések nem mentődnek el. Következő lecke: Adattisztítás.
+A jelölések nem mentődnek el. 
+
+## Következő lecke
+
+[5. Adattisztítás](05-adattisztitas.md)

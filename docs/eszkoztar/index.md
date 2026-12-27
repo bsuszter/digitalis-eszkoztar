@@ -73,6 +73,7 @@
   </a>
 
   <a class="tool-card" href="mini-animacios-studio/"><span class="tool-icon">🎞️</span><span class="tool-tag">KÉPKOCKÁS ANIMÁCIÓ</span><strong>Mini Animációs Stúdió</strong><span>Felület, képkockák, szereplők, lejátszás, JSON-projekt és GIF – képes segítségekkel.</span><span class="tool-link">Eszköztár megnyitása →</span></a>
+  <a class="tool-card" href="excel/"><span class="tool-icon">📊</span><span class="tool-tag">TÁBLÁZATKEZELÉS</span><strong>Excel</strong><span>Mentés, oszlopok törlése, fejlécek és adattisztítás.</span><span class="tool-link">Eszköztár megnyitása →</span></a>
   <a class="tool-card" href="forms/">
     <span class="tool-icon">📝</span>
     <span class="tool-tag">ADATGYŰJTÉS</span>
