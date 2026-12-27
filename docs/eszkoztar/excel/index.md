@@ -1,6 +1,6 @@
-# Microsoft Excel – adatok előkészítése
+# Microsoft Excel – adatok és számítások
 
-<div class="toolkit-hero"><div class="toolkit-hero__content"><span class="toolkit-eyebrow">TÁBLÁZATKEZELÉS</span><h2>Adattisztítás az asztali Excelben</h2><p>Az itt bemutatott műveleteket bármilyen táblázatos adatgyűjtésnél használhatod. A képek egy fiktív adatsoron mutatják a lépéseket.</p></div><div class="toolkit-hero__icon">📊</div></div>
+<div class="toolkit-hero"><div class="toolkit-hero__content"><span class="toolkit-eyebrow">TÁBLÁZATKEZELÉS</span><h2>Adattisztítás és számítások az asztali Excelben</h2><p>Az itt bemutatott műveleteket bármilyen táblázatos adatgyűjtésnél használhatod. A képek egy fiktív adatsoron mutatják a lépéseket.</p></div><div class="toolkit-hero__icon">📊</div></div>
 
 <h2 id="nyers">Nyers adatok áttekintése</h2>
 
@@ -43,3 +43,40 @@ Ellenőrizd, hogy a szükséges oszlopok megmaradtak, a fejléc rövid és a sz�
 ## Gyakorlófájl
 
 <a href="https://bsuszter.github.io/digitalis-eszkoztar/letoltesek/balprojekt/balprojekt_mintaadatok.xlsx">balprojekt_mintaadatok.xlsx</a> – 40 fiktív kérdőívválasz. A táblázat nem tényleges piackutatási eredmény.
+
+
+<h2 id="normal-tartomany">Excel-táblázat átalakítása normál tartománnyá</h2>
+
+Az Excel-táblázatok automatikusan bővülhetnek, és oszlopnevekkel is hivatkozhatunk rájuk. A normál tartományban a konkrét cellacímeket látjuk, például <code>D2:D41</code>. Most ezt a hivatkozási módot gyakoroljuk. Kattints a táblázat egy cellájába, válaszd a Táblázattervezés → Átalakítás tartománnyá parancsot, majd erősítsd meg. Ha már normál tartományod van, nem kell semmit tenned. Az adatok nem vesznek el.
+
+<h2 id="munkalap">Munkalap létrehozása és átnevezése</h2>
+
+Az alsó munkalapfülek melletti + jelre kattintva hozz létre új munkalapot. A fül nevére kattints duplán (vagy jobb kattintás → Átnevezés), írd be a nevet, és nyomj Entert.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-08-uj-munkalap.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-08-uj-munkalap.png" alt="Új munkalap létrehozása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Új munkalap létrehozása</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-09-munkalap-atnevezese.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-09-munkalap-atnevezese.png" alt="Munkalap átnevezése" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Munkalap átnevezése</figcaption></figure>
+
+<h2 id="fuggvenyek">Függvények és másik munkalap tartományának kijelölése</h2>
+
+A képlet egyenlőségjellel kezdődik, ezt követi a függvény neve és zárójelben a bemenet. Például <code>=DARAB(Adatok!A2:A41)</code>. Az Adatok! a munkalap neve, A2:A41 a cellatartomány. A saját fájlodban a címet mindig a tényleges tartomány szerint válaszd ki. A függvénynév begépelése után kattints a megfelelő munkalapra, jelöld ki a cellákat, zárd be a zárójelet, nyomj Entert. Az eredménycellát kijelölve a szerkesztőlécen megnézheted a képletet.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-10-fuggveny.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-10-fuggveny.png" alt="Függvény beírása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Függvény beírása</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-11-tartomany-kijelolese.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-11-tartomany-kijelolese.png" alt="Tartomány kijelölése másik munkalapon" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Tartomány kijelölése másik munkalapon</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-12-fuggveny-eredmenye.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-12-fuggveny-eredmenye.png" alt="A képlet és eredménye" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">A képlet és eredménye</figcaption></figure>
+
+<img src="https://bsuszter.github.io/digitalis-eszkoztar/images/balprojekt/alapfuggvenyek.svg" alt="Öt alapfüggvény szemléltetése" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy">
+
+<h2 id="cellaformazas">Cellaformázás</h2>
+
+Az oszlop szélességét a fejlécek közötti határvonal húzásával állíthatod be. Dupla kattintással automatikusan a tartalomhoz igazíthatod. A Kezdőlap lapon a Betűtípus csoportban állíthatod be a betűstílust, kitöltőszínt és szegélyeket (jelöld ki a formázandó cellákat). A Szám csoportban válassz pénznemet vagy számformátumot, és a tizedesjegy-növelő/csökkentő gombokkal állítsd be a megjelenített pontosságot. A megjelenítés kerekítése nem módosítja a tárolt számot.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-15-penznem.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-15-penznem.png" alt="Pénznemformátum beállítása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Pénznemformátum beállítása</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-16-tizedesjegyek.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-16-tizedesjegyek.png" alt="Tizedesjegyek számának módosítása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Tizedesjegyek számának módosítása</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png" alt="Cellaszegélyek beállítása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Cellaszegélyek beállítása</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-osszegzes.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-osszegzes.png" alt="Formázott összegző munkalap" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Formázott összegző munkalap</figcaption></figure>
