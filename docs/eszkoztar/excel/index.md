@@ -1,6 +1,8 @@
-# Microsoft Excel – adatok és számítások
+# <img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-ikon.svg" alt="" width="36" height="36" style="width:36px;height:36px;vertical-align:middle;object-fit:contain"> Microsoft Excel – adatok és számítások
 
-<div class="toolkit-hero"><div class="toolkit-hero__content"><span class="toolkit-eyebrow">TÁBLÁZATKEZELÉS</span><h2>Adattisztítás és számítások az asztali Excelben</h2><p>Az itt bemutatott műveleteket bármilyen táblázatos adatgyűjtésnél használhatod. A képek egy fiktív adatsoron mutatják a lépéseket.</p></div><div class="toolkit-hero__icon">📊</div></div>
+<div class="toolkit-hero"><div class="toolkit-hero__content"><span class="toolkit-eyebrow">TÁBLÁZATKEZELÉS</span><h2>Adattisztítás és számítások az asztali Excelben</h2><p>Az itt bemutatott műveleteket bármilyen táblázatos adatgyűjtésnél használhatod. A képek egy fiktív adatsoron mutatják a lépéseket.</p></div><div class="toolkit-hero__icon" style="background:#e2f1e8"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-ikon.svg" alt="" width="54" height="54" style="width:54px;height:54px;vertical-align:middle;object-fit:contain"></div></div>
+
+<div style="border:1px solid #d8e5ec;border-radius:12px;padding:12px 16px;margin:16px 0"><strong>Ugrás a művelethez</strong><p style="margin:8px 0 0"><strong>Adatok előkészítése:</strong> <a href="#nyers">Nyers adatok</a> · <a href="#mentes">Mentés</a> · <a href="#oszlop-torles">Oszlopok</a> · <a href="#fejlec">Fejlécek</a> · <a href="#szam">Számmá alakítás</a> · <a href="#eredmeny">Tisztított adatok</a> · <a href="#normal-tartomany">Normál tartomány</a></p><p style="margin:8px 0 0"><strong>Számítás és formázás:</strong> <a href="#munkalap">Munkalapok</a> · <a href="#fuggvenyek">Alapfüggvények</a> · <a href="#cellaformazas">Cellaformázás</a> · <a href="#darabha">DARABHA</a> · <a href="#hivatkozas">Cellahivatkozások</a></p></div>
 
 <h2 id="nyers">Nyers adatok áttekintése</h2>
 
