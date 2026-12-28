@@ -21,3 +21,5 @@
 <div class="check-panel"><label><input type="checkbox"><span>Négy megfelelő diagramtípust hoztam létre.</span></label><label><input type="checkbox"><span>A diagramok a saját gyakorisági táblázataimra hivatkoznak; az Összesen sort kihagytam.</span></label><label><input type="checkbox"><span>A címek, kategóriák és adatfeliratok jól olvashatók.</span></label><label><input type="checkbox"><span>Mind a négy diagram a Diagramok munkalapon szerepel.</span></label><label><input type="checkbox"><span>Három következtetést írtam a saját adataim alapján.</span></label><label><input type="checkbox"><span>A korábbi munkalapokat és képleteket megőriztem, elmentettem a fájlt.</span></label></div>
 
 A jelölések nem mentődnek el.
+
+[9. A bál költségvetése](09-koltsegvetes.md)
