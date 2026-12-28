@@ -3506,6 +3506,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tananyagok/digitalis-kultura/8-evfolyam/balprojekt/07-darabha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. DARABHA – Mit választottak a diákok?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -10149,6 +10177,8 @@
 <h2 id="normal-tartomany">Excel-táblázat átalakítása normál tartománnyá</h2>
 
 <p>Az Excel-táblázatok automatikusan bővülhetnek, és oszlopnevekkel is hivatkozhatunk rájuk. A normál tartományban a konkrét cellacímeket látjuk, például <code>D2:D41</code>. Most ezt a hivatkozási módot gyakoroljuk. Kattints az adatok egyik cellájába. <strong>Ha nem jelenik meg a Táblázattervezés fül, nincs teendőd: már normál tartományban dolgozol.</strong> Csak ha a fül megjelenik, válaszd a Táblázattervezés → Átalakítás tartománnyá parancsot, majd erősítsd meg. Nem kell a normál tartományt előbb Excel-táblázattá alakítani. Az adatok nem vesznek el.</p>
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-13-atalakitas-tablazatta.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-13-atalakitas-tablazatta.png" alt="Excel-táblázat esetén a Táblázattervezés fülön található az Átalakítás tartománnyá parancs." style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Excel-táblázat esetén a Táblázattervezés fülön található az Átalakítás tartománnyá parancs.</figcaption></figure>
+
 <h2 id="munkalap">Munkalap létrehozása és átnevezése</h2>
 
 <p>Az alsó munkalapfülek melletti + jelre kattintva hozz létre új munkalapot. A fül nevére kattints duplán (vagy jobb kattintás → Átnevezés), írd be a nevet, és nyomj Entert.</p>
@@ -10176,6 +10206,21 @@
 <figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-17-cellaformazas.png" alt="Cellaszegélyek beállítása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Cellaszegélyek beállítása</figcaption></figure>
 
 <figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-kesz-osszefoglalas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-18-kesz-osszefoglalas.png" alt="Formázott összegző munkalap" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Formázott összegző munkalap</figcaption></figure>
+
+<h2 id="darabha">DARABHA – feltétel alapján számolás</h2>
+
+<p>A DARABHA függvénynek két bemenete van: a keresési tartomány és a feltétel. A feltételt célszerű egy cellára hivatkozva megadni. Példa: <code>=DARABHA(Adatok!$C$2:$C$41;D2)</code>. Ekkor a függvény a C2:C41 tartományban keresi a D2 cellában szereplő értéket. A saját adatok tényleges tartományát használd.</p>
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-19-darabha.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-19-darabha.png" alt="DARABHA függvény a szerkesztőlécen" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">DARABHA függvény a szerkesztőlécen</figcaption></figure>
+
+<h2 id="hivatkozas">Relatív és abszolút cellahivatkozás</h2>
+
+<p>A relatív hivatkozás (D2) másoláskor elmozdul; a teljesen rögzített hivatkozás ($C$2:$C$41) változatlan marad. A képlet szerkesztésekor az F4 billentyűvel válthatsz a hivatkozási módok között; laptopon lehet, hogy Fn+F4 szükséges. A jobb alsó kitöltőjel lehúzásával másold a képletet. Normál cellatartományban dolgozz, ne Excel-táblázatban.</p>
+<p><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/balprojekt/darabha-hivatkozas.svg" alt="A DARABHA képlet három egymás alatti sorban." style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></p>
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-20-kepletmasolas.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-20-kepletmasolas.png" alt="Képlet másolása a kitöltőjellel" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Képlet másolása a kitöltőjellel</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-21-gyakorisag.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-21-gyakorisag.png" alt="Két példatáblázat a gyakorisági összesítésre" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Két példatáblázat a gyakorisági összesítésre</figcaption></figure>
+
+<p>A mintán szereplő számok a mintafájlból származnak. Saját adatokkal más eredményt kapsz; a számokat mindig képlet számítsa ki.</p>
 
 
 
