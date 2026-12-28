@@ -19,3 +19,5 @@
 <div class="check-panel"><label><input type="checkbox"><span>Négy gyakorisági táblázatot készítettem: téma, részvétel, büfé, jótékonyság.</span></label><label><input type="checkbox"><span>A gyakoriságokat DARABHA, az összesítéseket SZUM függvénnyel számoltam ki.</span></label><label><input type="checkbox"><span>A tartományokat rögzítettem, a feltételek hivatkozását helyesen másoltam.</span></label><label><input type="checkbox"><span>A saját adatforrásomhoz tartozó eredményeket ellenőriztem, nem kézzel írtam be.</span></label><label><input type="checkbox"><span>A korábbi összegzés megmaradt, és a munkafüzetet elmentettem.</span></label></div>
 
 A jelölések nem mentődnek el.
+
+[8. Beszélő diagramok](08-diagramok.md)

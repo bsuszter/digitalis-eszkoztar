@@ -2,7 +2,7 @@
 
 <div class="toolkit-hero"><div class="toolkit-hero__content"><span class="toolkit-eyebrow">TÁBLÁZATKEZELÉS</span><h2>Adattisztítás és számítások az asztali Excelben</h2><p>Az itt bemutatott műveleteket bármilyen táblázatos adatgyűjtésnél használhatod. A képek egy fiktív adatsoron mutatják a lépéseket.</p></div><div class="toolkit-hero__icon" style="background:#e2f1e8"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-ikon.svg" alt="" width="54" height="54" style="width:54px;height:54px;vertical-align:middle;object-fit:contain"></div></div>
 
-<div style="border:1px solid #d8e5ec;border-radius:12px;padding:12px 16px;margin:16px 0"><strong>Ugrás a művelethez</strong><p style="margin:8px 0 0"><strong>Adatok előkészítése:</strong> <a href="#nyers">Nyers adatok</a> · <a href="#mentes">Mentés</a> · <a href="#oszlop-torles">Oszlopok</a> · <a href="#fejlec">Fejlécek</a> · <a href="#szam">Számmá alakítás</a> · <a href="#eredmeny">Tisztított adatok</a> · <a href="#normal-tartomany">Normál tartomány</a></p><p style="margin:8px 0 0"><strong>Számítás és formázás:</strong> <a href="#munkalap">Munkalapok</a> · <a href="#fuggvenyek">Alapfüggvények</a> · <a href="#cellaformazas">Cellaformázás</a> · <a href="#darabha">DARABHA</a> · <a href="#hivatkozas">Cellahivatkozások</a></p></div>
+<div style="border:1px solid #d8e5ec;border-radius:12px;padding:12px 16px;margin:16px 0"><strong>Ugrás a művelethez</strong><p style="margin:8px 0 0"><strong>Adatok előkészítése:</strong> <a href="#nyers">Nyers adatok</a> · <a href="#mentes">Mentés</a> · <a href="#oszlop-torles">Oszlopok</a> · <a href="#fejlec">Fejlécek</a> · <a href="#szam">Számmá alakítás</a> · <a href="#eredmeny">Tisztított adatok</a> · <a href="#normal-tartomany">Normál tartomány</a></p><p style="margin:8px 0 0"><strong>Számítás és formázás:</strong> <a href="#munkalap">Munkalapok</a> · <a href="#fuggvenyek">Alapfüggvények</a> · <a href="#cellaformazas">Cellaformázás</a> · <a href="#darabha">DARABHA</a> · <a href="#hivatkozas">Cellahivatkozások</a></p><p style="margin:8px 0 0"><strong>Diagramok:</strong> <a href="#diagram-beszuras">Beszúrás</a> · <a href="#diagram-feliratok">Feliratok és formázás</a> · <a href="#diagram-athelyezese">Áthelyezés</a></p></div>
 
 <h2 id="nyers">Nyers adatok áttekintése</h2>
 
@@ -103,3 +103,24 @@ A relatív hivatkozás (D2) másoláskor elmozdul; a teljesen rögzített hivatk
 <figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-21-gyakorisag.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-21-gyakorisag.png" alt="Két példatáblázat a gyakorisági összesítésre" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Két példatáblázat a gyakorisági összesítésre</figcaption></figure>
 
 A mintán szereplő számok a mintafájlból származnak. Saját adatokkal más eredményt kapsz; a számokat mindig képlet számítsa ki.
+
+
+<h2 id="diagram-beszuras">Diagram beszúrása</h2>
+
+Jelöld ki a kategórianeveket és az értékeket, a fejlécekkel együtt, de az összesítő sor nélkül. A Beszúrás menüszalagon válassz diagramtípust: összehasonlításhoz oszlopot vagy sávot, egy egész részeinek megjelenítéséhez kördiagramot. Válaszd a kétdimenziós típust, így könnyebben leolvashatók az értékek.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-22-diagram-adatok.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-22-diagram-adatok.png" alt="Diagram adattartományának kijelölése" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Diagram adattartományának kijelölése</figcaption></figure>
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-23-diagram-beszuras.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-23-diagram-beszuras.png" alt="Diagramtípus kiválasztása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Diagramtípus kiválasztása</figcaption></figure>
+
+<h2 id="diagram-feliratok">Diagramcím, adatfeliratok és formázás</h2>
+
+Kattints a diagram címére, és írd át. A kijelölt diagram mellett a + jellel, vagy a Diagramtervezés → Diagram-összetevő hozzáadása menüben jelenítsd meg az adatfeliratokat. A kördiagramon az adatfeliratok egyikére jobb kattintással válaszd az Adatfeliratok formázása parancsot; a feliratbeállításoknál jelöld be a Százalékot és szükség szerint töröld az Érték jelölését. A jelmagyarázat vagy a kategórianév segít az egyes szeletek megkülönböztetésében. Méretezd és helyezd el a diagramot úgy, hogy a teljes cím és minden felirat olvasható legyen.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-24-adatfeliratok.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-24-adatfeliratok.png" alt="Adatfeliratok bekapcsolása" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Adatfeliratok bekapcsolása</figcaption></figure>
+
+<h2 id="diagram-athelyezese">Diagram áthelyezése másik munkalapra</h2>
+
+Hozd létre a célmunkalapot. Kattints a diagramra, majd a Diagramtervezés → Diagram áthelyezése parancsra (a diagram területén a helyi menüből is elérhető). Az Objektumként beállítással válaszd ki a célmunkalapot; az Új lap külön diagramlapot készít. A diagram továbbra is az eredeti adatokat használja.
+
+<figure style="margin:14px 0;padding:10px;border:1px solid #d8e5ec;border-radius:12px;background:#fff"><a href="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-25-diagram-athelyezese.png"><img src="https://bsuszter.github.io/digitalis-eszkoztar/images/excel/excel-25-diagram-athelyezese.png" alt="Diagram áthelyezése munkalapra" style="display:block;width:100%;max-width:680px;height:auto;margin:14px auto" loading="lazy"></a><figcaption style="text-align:center;font-size:.9em">Diagram áthelyezése munkalapra</figcaption></figure>
