@@ -42,6 +42,12 @@ A kattintás után megjelenik az elemválasztó ablak. Itt több csoportból vá
   <figcaption>Az elemválasztó ablak fő csoportjai.</figcaption>
 </figure>
 
+## A folyamatábra alapjelei
+
+A folyamatábra alakzatai eltérő műveleteket jelölnek. Az ovális a kezdést vagy a véget, a téglalap egy műveletet, a paralelogramma be- vagy kimenetet, a rombusz feltételt vagy döntést jelöl. A nyilak határozzák meg a végrehajtás sorrendjét. A színek csak segítenek a megkülönböztetésben.
+
+<figure class="tool-figure tool-figure--wide"><img src="../../../images/microbit/iranytu/01-folyamatabra-jelek.svg" alt="Folyamatábra alapjelei: ovális, téglalap, paralelogramma, rombusz és nyíl."><figcaption>Az alakzat jelentése és a nyilak iránya a fontos.</figcaption></figure>
+
 ## A legfontosabb csoportok
 
 <div class="mini-grid">

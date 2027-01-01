@@ -129,6 +129,7 @@ nav:
                   - Áttekintés: tananyagok/digitalis-kultura/7-evfolyam/microbit/index.md
                   - Iránytűprojekt:
                       - 0. A kihívás: tananyagok/digitalis-kultura/7-evfolyam/microbit/iranytu/index.md
+                      - 1. Gondolkodj programozóként!: tananyagok/digitalis-kultura/7-evfolyam/microbit/iranytu/01-gondolkodj-programozokent.md
               - 3D tervezés – KRESZ-tanpálya:
                   - Projekt áttekintés: tananyagok/digitalis-kultura/7-evfolyam/kresz-tanpalya/index.md
                   - 1. Készítsd el a talpat és az oszlopot!: tananyagok/digitalis-kultura/7-evfolyam/kresz-tanpalya/talp-es-oszlop-tinkercad.md
@@ -237,6 +238,7 @@ nav:
           - Kezdés:
               - Flowgorithm indítása: eszkoztar/flowgorithm/inditas.md
               - Választható elemek: eszkoztar/flowgorithm/valaszthato-elemek.md
+              - Szöveg kiírása: eszkoztar/flowgorithm/szoveg-kiirasa.md
           - Adatok és változók:
               - Deklarálás (változó): eszkoztar/flowgorithm/deklaralas.md
               - Adat beolvasása és felhasználása: eszkoztar/flowgorithm/beolvasas.md
