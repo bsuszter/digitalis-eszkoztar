@@ -79,6 +79,14 @@
     <span>Vizsgálj meg egy feltételt, és folytasd a programot az igaz vagy a hamis ágon.</span>
     <span class="tool-link">Megnyitás →</span>
   </a>
+
+  <a class="tool-card" href="tobb-elagazas/">
+    <span class="tool-icon">🔀</span>
+    <span class="tool-tag">DÖNTÉSI LÁNC</span>
+    <strong>Több elágazás egymásba ágyazása</strong>
+    <span>Vizsgálj meg több, egymást kizáró lehetőséget, és válassz pontosan egy eredményt.</span>
+    <span class="tool-link">Megnyitás →</span>
+  </a>
 </div>
 
 <div class="mini-grid">
