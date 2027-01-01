@@ -18,6 +18,14 @@
     <span class="tool-link">Projekt megnyitása →</span>
   </a>
 
+  <a class="tool-card" href="microbit/">
+    <span class="tool-icon">🧭</span>
+    <span class="tool-tag">PROGRAMOZÁS · ALGORITMIKUS GONDOLKODÁS</span>
+    <strong>micro:bit – Iránytűprojekt</strong>
+    <span>Fedezd fel az irányérzékelőt, tervezz folyamatábrát, majd készíts működő digitális iránytűt!</span>
+    <span class="tool-link">Projekt megnyitása →</span>
+  </a>
+
   <a class="tool-card" href="kresz-tanpalya/">
     <span class="tool-icon">🚦</span>
     <span class="tool-tag">3D TERVEZÉS · KÖZÖS PROJEKT</span>

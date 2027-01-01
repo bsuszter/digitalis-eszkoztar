@@ -29,6 +29,7 @@
 ## 🎛️ Bemenetek és döntések
 <div class="tool-grid">
   <a class="tool-card" href="szenzorok/"><span class="tool-icon">🌡️</span><strong>Szenzorok lekérdezése</strong><span>Gyorsulás, fényerő, iránytű és hőmérséklet.</span><span class="tool-link">Megnyitás →</span></a>
+  <a class="tool-card" href="iranytulabor/"><span class="tool-icon">🧭</span><strong>Iránytűlabor</strong><span>Fokértékek felfedezése forgatható mutatóval.</span><img src="../../images/microbit/iranytu/fokskala.svg" alt="" style="width:100%;max-width:145px;height:auto;margin:auto"><span class="tool-link">Megnyitás →</span></a>
   <a class="tool-card" href="elagazas/"><span class="tool-icon">🔀</span><strong>Feltételek és elágazás</strong><span>Döntés egy vagy több feltétel alapján.</span><span class="tool-link">Megnyitás →</span></a>
 </div>
 

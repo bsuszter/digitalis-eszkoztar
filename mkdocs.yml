@@ -125,6 +125,10 @@ nav:
                   - 2. Gondolkodj régészként!: tananyagok/digitalis-kultura/7-evfolyam/jovo-regeszei/02-gondolkodj-regeszkent.md
                   - 3. Katalógusváz: tananyagok/digitalis-kultura/7-evfolyam/jovo-regeszei/03-katalogusvaz.md
                   - 4. Leletazonosító: tananyagok/digitalis-kultura/7-evfolyam/jovo-regeszei/04-leletazonosito.md
+              - micro:bit:
+                  - Áttekintés: tananyagok/digitalis-kultura/7-evfolyam/microbit/index.md
+                  - Iránytűprojekt:
+                      - 0. A kihívás: tananyagok/digitalis-kultura/7-evfolyam/microbit/iranytu/index.md
               - 3D tervezés – KRESZ-tanpálya:
                   - Projekt áttekintés: tananyagok/digitalis-kultura/7-evfolyam/kresz-tanpalya/index.md
                   - 1. Készítsd el a talpat és az oszlopot!: tananyagok/digitalis-kultura/7-evfolyam/kresz-tanpalya/talp-es-oszlop-tinkercad.md
@@ -251,6 +255,7 @@ nav:
               - Változók: eszkoztar/microbit/valtozok.md
               - Matematikai műveletek: eszkoztar/microbit/matek.md
               - Szenzorok lekérdezése: eszkoztar/microbit/szenzorok.md
+              - Iránytűlabor: eszkoztar/microbit/iranytulabor.md
               - Feltételek és elágazás: eszkoztar/microbit/elagazas.md
           - Ciklusok:
               - Egyszerű számlálós ciklus: eszkoztar/microbit/egyszeru-ciklus.md
