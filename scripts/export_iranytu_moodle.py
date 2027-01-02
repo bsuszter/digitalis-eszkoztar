@@ -12,6 +12,7 @@ LESSONS = (
     ("index.md", "00-a-kihivas.html", "../../../../../"),
     ("01-gondolkodj-programozokent.md", "01-gondolkodj-programozokent.html", "../../../../../../"),
     ("02-az-elso-iranytualgoritmus.md", "02-az-elso-iranytualgoritmus.html", "../../../../../../"),
+    ("03-iranyok-es-tartomanyok.md", "03-iranyok-es-tartomanyok.html", "../../../../../../"),
 )
 
 def main():

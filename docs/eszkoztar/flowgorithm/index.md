@@ -87,10 +87,13 @@
     <span>Vizsgálj meg több, egymást kizáró lehetőséget, és válassz pontosan egy eredményt.</span>
     <span class="tool-link">Megnyitás →</span>
   </a>
-</div>
-
-<div class="mini-grid">
-  <div class="mini-card"><span class="mini-icon">🧮</span><strong>Feltételek és operátorok</strong><span>Összehasonlítások, logikai feltételek és gyakori jelek. <em>Hamarosan.</em></span></div>
+  <a class="tool-card" href="feltetelek-es-operatorok/">
+    <span class="tool-icon">🧮</span>
+    <span class="tool-tag">ÖSSZETETT FELTÉTEL</span>
+    <strong>Feltételek és operátorok</strong>
+    <span>Hasonlíts össze értékeket, és kapcsolj össze feltételeket ÉS, VAGY műveletekkel.</span>
+    <span class="tool-link">Megnyitás →</span>
+  </a>
 </div>
 
 ## Ciklusok
