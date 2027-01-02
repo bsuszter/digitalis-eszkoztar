@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "sections": {
+    "meres": {
+      "title": "Folyamatos mérés",
+      "questions": [
+        {
+          "id": "m-blokk",
+          "prompt": "Melyik blokkban mérjük újra és újra az irányt?",
+          "options": [
+            {
+              "label": "Indításkor",
+              "hint": "Ez csak egyszer fut le. Mi történne, ha utána elfordítod az eszközt?"
+            },
+            {
+              "label": "Állandóan"
+            },
+            {
+              "label": "A gomb megnyomásakor",
+              "hint": "Ez gombnyomáshoz kötné a frissítést. Most azt szeretnénk, hogy anélkül is működjön."
+            }
+          ],
+          "correct": 1,
+          "explanation": "Az állandóan blokk ismételten fut, így a program újra és újra mérést végez."
+        },
+        {
+          "id": "m-valtozo",
+          "prompt": "Mit tároljon az irany változó minden ismétlés elején?",
+          "options": [
+            {
+              "label": "A legfrissebb mért fokértéket"
+            },
+            {
+              "label": "A 90-es számot",
+              "hint": "A 90° mindig Keletet jelent. Mi történne más irány esetén?"
+            },
+            {
+              "label": "Az első mérés értékét",
+              "hint": "Ha nem frissítjük, a program az elfordulás után is a régi értékkel dolgozna."
+            }
+          ],
+          "correct": 0,
+          "explanation": "Minden ismétlésben újra lekérdezzük az iránytűt, és az eredményt az irany változóban tároljuk."
+        },
+        {
+          "id": "m-mi-utan",
+          "prompt": "Mikor vizsgáljuk meg a feltételeket?",
+          "options": [
+            {
+              "label": "A mérés előtt",
+              "hint": "A feltételnek a friss értéket kell vizsgálnia, nem az előző mérését."
+            },
+            {
+              "label": "Csak indításkor",
+              "hint": "Az eszköz később is elfordulhat, ezért folyamatosan kell dönteni."
+            },
+            {
+              "label": "Az új fokérték eltárolása után"
+            }
+          ],
+          "correct": 2,
+          "explanation": "A mérés, értékadás és döntés ebben a sorrendben ismétlődik. A feltételek így ugyanabból a friss értékből indulnak ki."
+        }
+      ]
+    },
+    "dontes": {
+      "title": "Az északi irány feltétele",
+      "questions": [
+        {
+          "id": "d-es-vagy",
+          "prompt": "Melyik feltétel ismeri fel helyesen az Északot?",
+          "options": [
+            {
+              "label": "irany < 45 ÉS irany >= 315",
+              "hint": "Lehet-e egyszerre 45-nél kisebb és legalább 315 ugyanaz a szám?"
+            },
+            {
+              "label": "irany < 45 VAGY irany >= 315"
+            },
+            {
+              "label": "irany < 45 VAGY irany > 315",
+              "hint": "Vizsgáld meg külön a 315°-ot: a második feltételben szerepel az egyenlőség?"
+            }
+          ],
+          "correct": 1,
+          "explanation": "Az Észak két része 0–44 és 315–359, ezért VAGY szükséges. A 315° is Észak."
+        },
+        {
+          "id": "d-ures",
+          "prompt": "A program egyelőre csak Északot jelzi. Miért töröljük a kijelzőt a különben ágban?",
+          "options": [
+            {
+              "label": "Hogy ne maradjon ott a korábbi E betű"
+            },
+            {
+              "label": "Hogy a mért fokérték nullára változzon",
+              "hint": "A kijelző törlése nem változtatja meg a szenzor mérését."
+            },
+            {
+              "label": "Hogy leálljon a program",
+              "hint": "A kijelző törlése csak a LED-ekre hat; az állandóan blokk tovább fut."
+            }
+          ],
+          "correct": 0,
+          "explanation": "Ha a feltétel már hamis, a korábbi E betű félrevezető lenne. A törlés láthatóvá teszi a változást."
+        },
+        {
+          "id": "d-315",
+          "prompt": "Mit kell mutatnia a kijelzőnek 315° esetén?",
+          "options": [
+            {
+              "label": "Üres kijelzőt",
+              "hint": "A 315° pontosan az északi tartomány kezdete."
+            },
+            {
+              "label": "K-t",
+              "hint": "Kelet a 45–134° közötti tartomány."
+            },
+            {
+              "label": "E-t"
+            }
+          ],
+          "correct": 2,
+          "explanation": "A nagyobb vagy egyenlő összehasonlítás a 315°-ot is elfogadja."
+        }
+      ]
+    },
+    "teszteles": {
+      "title": "Teszteld a programot!",
+      "questions": [
+        {
+          "id": "t-hatar",
+          "prompt": "Melyik értékpárral vizsgálod meg, hogy Keletből helyesen vált-e Délbe?",
+          "options": [
+            {
+              "label": "90 és 180",
+              "hint": "A főirányok közepe működhet akkor is, ha a határérték hibás."
+            },
+            {
+              "label": "44 és 45",
+              "hint": "Ez Észak és Kelet határa."
+            },
+            {
+              "label": "134 és 135"
+            }
+          ],
+          "correct": 2,
+          "explanation": "134° még Kelet, 135° már Dél. Ez a két szomszédos érték jól észrevehetővé teszi a határhibát."
+        },
+        {
+          "id": "t-ny",
+          "prompt": "Mit vársz a 314° → 315° változásnál?",
+          "options": [
+            {
+              "label": "Ny → E"
+            },
+            {
+              "label": "E → Ny",
+              "hint": "Nézd meg, melyik a nyugati tartomány utolsó és az északi első értéke."
+            },
+            {
+              "label": "Ny → Ny",
+              "hint": "315° már az északi tartományba esik."
+            }
+          ],
+          "correct": 0,
+          "explanation": "314° még Nyugat, 315° már Észak. A tartomány kezdetét mindig beleszámítjuk."
+        },
+        {
+          "id": "t-ideiglenes",
+          "prompt": "Pontos határértéket rögzített számmal teszteltél. Mit kell tenned beadás előtt?",
+          "options": [
+            {
+              "label": "Maradjon a rögzített szám",
+              "hint": "A program így nem érzékelné az elfordulást."
+            },
+            {
+              "label": "Visszaállítani az iránytű lekérdezését"
+            },
+            {
+              "label": "Törölni az irany változót",
+              "hint": "A döntések ezt a változót használják. A szenzort kell visszakapcsolni."
+            }
+          ],
+          "correct": 1,
+          "explanation": "A rögzített szám csak a tesztet szolgálta. A végleges programnak az érzékelő friss értékéből kell döntenie."
+        }
+      ]
+    }
+  }
+}
