@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini tudáspróba</title>
+  <style>
+    :root{color-scheme:light;--ink:#26373e;--muted:#526965;--teal:#145950;--border:#c6ddd6;--mint:#e8f4f1;--sand:#fff6e2;--focus:#226e63}
+    *{box-sizing:border-box}
+    body{margin:0;padding:10px;background:#f5f8f7;color:var(--ink);font:16px/1.45 Arial,Helvetica,sans-serif}
+    main{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;padding:18px 20px;box-shadow:0 2px 6px #1459500c}
+    header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+    .kicker{display:flex;align-items:center;gap:7px;color:var(--teal);font-size:13px;font-weight:bold;letter-spacing:.035em;text-transform:uppercase}
+    .kicker svg{width:24px;height:24px;flex-shrink:0}
+    h1{font-size:20px;line-height:1.25;color:var(--teal);margin:4px 0 0}
+    #progress{flex-shrink:0;color:var(--muted);font-size:14px;align-self:center;font-variant-numeric:tabular-nums}
+    #prompt{font-size:19px;line-height:1.36;font-weight:bold;margin:0 0 13px}
+    #prompt:focus{outline:none}
+    .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+    button{font:inherit;cursor:pointer}
+    .choice{display:flex;align-items:center;gap:9px;width:100%;min-height:47px;text-align:left;background:#fff;border:1px solid #b9d1c9;border-radius:10px;padding:10px 12px;color:var(--ink);transition:background .12s,border-color .12s;overflow-wrap:anywhere}
+    .choice:hover:not(:disabled){background:#f1f8f6;border-color:#62998c}
+    .choice:focus-visible,.action:focus-visible,.restart:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+    .letter{display:grid;place-items:center;flex:0 0 26px;height:26px;background:#edf3f1;border-radius:50%;font-size:13px;font-weight:bold;color:var(--teal)}
+    .choice[data-state="correct"]{background:var(--mint);border:2px solid #4d927f;padding:9px 11px;font-weight:bold}
+    .choice[data-state="wrong"]{background:var(--sand);border:2px solid #c69c52;padding:9px 11px}
+    .choice:disabled{cursor:default}
+    #feedback{margin-top:12px;padding:10px 13px;border:1px solid #dae7e2;border-radius:10px;background:#f5f8f7;min-height:48px;color:var(--muted)}
+    #feedback[data-state="wrong"]{background:var(--sand);border-color:#e3c88e;color:#55431f}
+    #feedback[data-state="correct"],#feedback[data-state="complete"]{background:var(--mint);border-color:#b9d8ce;color:var(--teal)}
+    #feedback strong{display:block;color:inherit;margin-bottom:3px}
+    #feedback p{margin:0}
+    .actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+    .action{border:1px solid var(--teal);background:var(--teal);color:white;padding:8px 14px;border-radius:9px;font-weight:bold;min-height:40px}
+    .action:disabled{opacity:.42;cursor:not-allowed}
+    .restart{border:0;background:transparent;color:var(--teal);padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+    .action[hidden],.restart[hidden],#quiz[hidden]{display:none}
+    .foot{font-size:13px;color:var(--muted);margin:10px 0 0}
+    .status{margin:0}
+    @media(max-width:480px){body{padding:6px}main{padding:13px 12px;border-radius:12px}.options{grid-template-columns:1fr}#prompt{font-size:17px}h1{font-size:18px}.choice{padding:7px 10px;min-height:40px}.choice[data-state="correct"],.choice[data-state="wrong"]{padding:6px 9px}.letter{height:23px;flex-basis:23px}.actions{margin-top:8px}#feedback{margin-top:9px}.foot{margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main aria-label="Önellenőrző mini teszt">
+    <header>
+      <div>
+        <div class="kicker"><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="3" width="20" height="22" rx="5" fill="#e8f4f1" stroke="#377c6d" stroke-width="1.5"/><path d="M9 10l2 2 4-5M9 18l2 2 4-5M17 11h3M17 19h3" stroke="#145950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Tudáspróba</div>
+        <h1 id="topic">Kérdések betöltése…</h1>
+      </div>
+      <div id="progress" aria-live="polite"></div>
+    </header>
+    <p id="status" class="status" role="status">Egy pillanat…</p>
+    <noscript><p>A tudáspróbához JavaScript szükséges. Nyisd meg JavaScriptet támogató böngészőben!</p></noscript>
+    <div id="quiz" hidden>
+      <p id="prompt" tabindex="-1"></p>
+      <div id="options" class="options" role="group" aria-labelledby="prompt"></div>
+      <div id="feedback" aria-live="polite" aria-atomic="true"></div>
+      <div class="actions">
+        <button id="restart" class="restart" type="button" hidden>Újrakezdem</button>
+        <button id="next" class="action" type="button" hidden disabled>Következő kérdés</button>
+      </div>
+      <p class="foot">Önellenőrzés – nincs pontozás, a válaszaid nem kerülnek eltárolásra.</p>
+    </div>
+  </main>
+  <script>
+    "use strict";
+    const $ = id => document.getElementById(id);
+    const params = new URLSearchParams(location.search);
+    const bankId = params.get("quiz") || "iranytu-03";
+    const sectionId = params.get("section") || "tartomanyok";
+    const validId = /^[a-z0-9][a-z0-9-]{0,60}$/;
+    let items = [], index = 0, solved = false;
+    const message = (state, title, body) => {
+      const area = $("feedback");
+      area.dataset.state = state;
+      area.replaceChildren();
+      if (title) { const heading = document.createElement("strong"); heading.textContent = title; area.append(heading); }
+      const p = document.createElement("p"); p.textContent = body; area.append(p);
+    };
+    function render(focus = false) {
+      const q = items[index];
+      solved = false;
+      $("prompt").textContent = q.prompt;
+      $("progress").textContent = items.length > 1 ? (index+1) + " / " + items.length : "";
+      $("options").replaceChildren();
+      q.options.forEach((opt,i) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "choice";
+        b.setAttribute("aria-pressed","false");
+        const letter = document.createElement("span"); letter.className="letter"; letter.setAttribute("aria-hidden","true"); letter.textContent = String.fromCharCode(65+i);
+        const label = document.createElement("span"); label.textContent = opt.label;
+        b.append(letter,label); b.addEventListener("click",()=>choose(i)); $("options").append(b);
+      });
+      message("idle", "", "Válassz egy választ!");
+      $("next").hidden = items.length===1 || index===items.length-1;
+      $("next").disabled = true;
+      $("restart").hidden = index===0;
+      if(focus) $("prompt").focus({preventScroll:true});
+    }
+    function choose(i) {
+      if(solved) return;
+      const q = items[index]; 
+      const correct = i===q.correct;
+      solved = correct;
+      [...$("options").children].forEach((b,j)=>{
+        b.dataset.state = j===i ? (correct?"correct":"wrong") : "";
+        b.setAttribute("aria-pressed",j===i?"true":"false");
+        if(correct) b.disabled = true;
+      });
+      if(correct) {
+        const last = index===items.length-1;
+        message(last?"complete":"correct",last && items.length>1 ? "Helyes! A tudáspróba végére értél." : "Helyes válasz!",q.explanation);
+        $("next").disabled = last;
+        $("restart").hidden = false;
+      } else {
+        message("wrong","Gondold át újra!",q.options[i].hint || q.hint || "Olvasd el még egyszer a kérdést, majd próbálj másik választ!");
+      }
+    }
+    $("next").addEventListener("click",()=>{if(solved && index<items.length-1){index++;render(true);}});
+    $("restart").addEventListener("click",()=>{index=0;render(true);});
+    function validate(section) {
+      return section && typeof section.title==="string" && Array.isArray(section.questions) && section.questions.length>0 && section.questions.every(q =>
+        typeof q.prompt==="string" && typeof q.explanation==="string" && Array.isArray(q.options) && q.options.length>=2 && q.options.length<=6 && q.options.every(o=>typeof o.label==="string" && o.label.trim()) && Number.isInteger(q.correct) && q.correct>=0 && q.correct<q.options.length);
+    }
+    async function init() {
+      try {
+        if(!validId.test(bankId) || !validId.test(sectionId)) throw Error("Érvénytelen azonosító");
+        const response = await fetch("banks/"+bankId+".json");
+        if(!response.ok) throw Error("A kérdésbank nem érhető el");
+        const bank = await response.json();
+        if(bank.version!==1 || !Object.hasOwn(bank.sections || {},sectionId)) throw Error("Ismeretlen kérdéscsoport");
+        const section = bank.sections[sectionId];
+        if(!validate(section)) throw Error("Hibás kérdéscsoport");
+        items = section.questions;
+        $("topic").textContent=section.title; document.title=section.title+" – Mini tudáspróba";
+        $("status").hidden=true; $("quiz").hidden=false; render();
+      } catch(e) {
+        $("topic").textContent="Nem sikerült betölteni a tudáspróbát";
+        $("status").textContent="Ellenőrizd a hivatkozást, vagy frissítsd az oldalt.";
+      }
+    }
+    init();
+  </script>
+</body>
+</html>

@@ -31,6 +31,7 @@ jobs:
         run: |
           python scripts/check_moodle_exports.py
           python scripts/export_iranytu_moodle.py --check
+          python scripts/check_mini_teszt.py
 
       - name: Build site
         run: mkdocs build --strict

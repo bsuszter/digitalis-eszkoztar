@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "sections": {
+    "tartomanyok": {
+      "title": "Főirányok felismerése",
+      "questions": [
+        {
+          "id": "t-12",
+          "prompt": "Melyik főirányhoz tartozik a 12°-os érték?",
+          "options": [
+            {
+              "label": "Észak"
+            },
+            {
+              "label": "Kelet",
+              "hint": "A Kelet tartománya 45°-nál kezdődik. A 12° ennél kisebb."
+            },
+            {
+              "label": "Dél",
+              "hint": "A Délhez tartozó értékek 135°-nál kezdődnek. Nézd meg a skála elejét!"
+            },
+            {
+              "label": "Nyugat",
+              "hint": "A Nyugat a 270° körüli szektor. Keresd a 0° közelében lévő tartományt!"
+            }
+          ],
+          "correct": 0,
+          "explanation": "12° a 0–44°-os északi tartományrészben van."
+        },
+        {
+          "id": "t-110",
+          "prompt": "Melyik főirányhoz tartozik a 110°-os érték?",
+          "options": [
+            {
+              "label": "Észak",
+              "hint": "Az Észak a 0° körüli szektor. A 110° a 90°-hoz közelebb van."
+            },
+            {
+              "label": "Kelet"
+            },
+            {
+              "label": "Dél",
+              "hint": "135°-tól kezdődik a déli tartomány. A 110° még kisebb ennél."
+            },
+            {
+              "label": "Nyugat",
+              "hint": "A Nyugat 225°-nál kezdődik. A 110° ennél jóval kisebb."
+            }
+          ],
+          "correct": 1,
+          "explanation": "110° 45° és 134° közé esik, tehát Kelet."
+        },
+        {
+          "id": "t-200",
+          "prompt": "Melyik főirányhoz tartozik a 200°-os érték?",
+          "options": [
+            {
+              "label": "Észak",
+              "hint": "Az Észak két része 0–44° és 315–359°. A 200° egyikbe sem tartozik."
+            },
+            {
+              "label": "Kelet",
+              "hint": "A keleti tartomány 134°-nál véget ér. A 200° nagyobb ennél."
+            },
+            {
+              "label": "Dél"
+            },
+            {
+              "label": "Nyugat",
+              "hint": "225° a nyugati tartomány első értéke; a 200° még kisebb."
+            }
+          ],
+          "correct": 2,
+          "explanation": "200° 135° és 224° közé esik, tehát Dél."
+        },
+        {
+          "id": "t-300",
+          "prompt": "Melyik főirányhoz tartozik a 300°-os érték?",
+          "options": [
+            {
+              "label": "Észak",
+              "hint": "Az északi tartomány a skála végén csak 315°-nál kezdődik. A 300° még kisebb."
+            },
+            {
+              "label": "Kelet",
+              "hint": "A Kelet 90° körül helyezkedik el. Nézd meg a 270° körüli szektort!"
+            },
+            {
+              "label": "Dél",
+              "hint": "A déli tartomány 224°-nál véget ér. A 300° nagyobb ennél."
+            },
+            {
+              "label": "Nyugat"
+            }
+          ],
+          "correct": 3,
+          "explanation": "300° a 225–314°-os nyugati tartományban van."
+        }
+      ]
+    },
+    "es": {
+      "title": "Az ÉS kapcsolat",
+      "questions": [
+        {
+          "id": "es-134",
+          "prompt": "Az irany értéke 134. Igaz-e az irany >= 45 and irany < 135 feltétel?",
+          "options": [
+            {
+              "label": "Igaz"
+            },
+            {
+              "label": "Hamis",
+              "hint": "Vizsgáld külön a két részfeltételt: 134 legalább 45? És kisebb 135-nél?"
+            }
+          ],
+          "correct": 0,
+          "explanation": "Mindkét részfeltétel igaz, ezért az egész ÉS feltétel igaz. 134° még Kelet."
+        },
+        {
+          "id": "es-hatar",
+          "prompt": "Melyik összehasonlítással érjük el, hogy a 45° is a keleti tartományba kerüljön?",
+          "options": [
+            {
+              "label": "irany > 45",
+              "hint": "A nagyobb mint jel nem fogadja el magát a 45-öt."
+            },
+            {
+              "label": "irany >= 45"
+            },
+            {
+              "label": "irany < 45",
+              "hint": "A kisebb mint jel a 45 alatti értékeket választja ki, nem a 45-öt és az afeletti értékeket."
+            }
+          ],
+          "correct": 1,
+          "explanation": "A >= azt jelenti, hogy nagyobb VAGY egyenlő. Így a 45° is megfelel a feltételnek."
+        }
+      ]
+    },
+    "vagy": {
+      "title": "Az északi tartomány és a VAGY",
+      "questions": [
+        {
+          "id": "vagy-mi",
+          "prompt": "Melyik logikai kapcsolat kell az északi tartomány két részének összekapcsolásához?",
+          "options": [
+            {
+              "label": "ÉS – mindkét feltételnek igaznak kell lennie",
+              "hint": "Lehet-e egy szám egyszerre kisebb 45-nél és legalább 315?"
+            },
+            {
+              "label": "VAGY – legalább az egyik feltétel igaz"
+            }
+          ],
+          "correct": 1,
+          "explanation": "Az Északhoz két külön tartományrész tartozik: 0–44° és 315–359°. Elég, ha a fokérték az egyikben van."
+        },
+        {
+          "id": "vagy-helyett-es",
+          "prompt": "Mi történne, ha az északi feltételben a VAGY helyett ÉS-t használnánk?",
+          "options": [
+            {
+              "label": "Minden fokérték Észak lenne.",
+              "hint": "Az ÉS csak akkor igaz, ha mindkét összehasonlítás igaz. Próbáld ki gondolatban a 0-t!"
+            },
+            {
+              "label": "Csak 0° és 359° lenne Észak.",
+              "hint": "0 kisebb 45-nél, de nem legalább 315; 359 legalább 315, de nem kisebb 45-nél."
+            },
+            {
+              "label": "Egyetlen fokérték sem felelne meg."
+            }
+          ],
+          "correct": 2,
+          "explanation": "Egy szám sem lehet egyszerre kisebb 45-nél és legalább 315. Az ÉS feltétel mindig hamis lenne."
+        }
+      ]
+    }
+  }
+}
